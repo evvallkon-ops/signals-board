@@ -1,61 +1,23 @@
 {
-  "theme": "обучение AI",
-  "audience": "люди, которые хотят применять AI в работе и жизни",
-  "product": "курсы и лаборатории по применению AI",
+  "theme": "AI-native",
   "language": "ru",
   "window_days": 7,
   "top_per_platform": 3,
-  "model": "anthropic/claude-sonnet-5",
+  "model": "gpt-6-sol",
   "tiktok": [
-    {
-      "handle": "rileybrown.ai",
-      "person": "riley brown"
-    },
-    {
-      "handle": "nate.b.jones",
-      "person": "nate b jones"
-    }
+    { "handle": "rileybrown.ai", "person": "riley brown" },
+    { "handle": "nate.b.jones", "person": "nate b jones" },
+    { "handle": "rileynickerson.ai" }
   ],
   "youtube": [
-    {
-      "handle": "deeplearningai"
-    },
-    {
-      "handle": "TwoMinutePapers"
-    },
-    {
-      "handle": "aiexplained-official"
-    },
-    {
-      "handle": "mreflow"
-    },
-    {
-      "handle": "matthew_berman"
-    },
-    {
-      "handle": "NateBJones",
-      "person": "nate b jones"
-    },
-    {
-      "handle": "futurepedia_io"
-    },
-    {
-      "handle": "mattvidpro"
-    },
-    {
-      "handle": "WesRoth"
-    },
-    {
-      "handle": "AllAboutAI"
-    }
-  ],
-  "news": {
-    "enabled": false,
-    "category": "ai",
-    "hours": 24,
-    "min_sources": 2,
-    "max_new_per_run": 4,
-    "refresh_hours": 6,
-    "keep_hours": 72
-  }
+    { "handle": "RileyBrownAI", "person": "riley brown" },
+    { "handle": "NateBJones", "person": "nate b jones" },
+    { "handle": "IndyDevDan" },
+    { "handle": "NickSaraev" },
+    { "handle": "nateherk" },
+    { "handle": "matthew_berman" },
+    { "handle": "GregIsenberg" },
+    { "handle": "DuncanRogoff" },
+    { "handle": "Chase-H-AI" }
+  ]
 }

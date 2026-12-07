@@ -36,11 +36,39 @@ jobs:
       - name: Сбор TikTok и YouTube
         run: node scripts/collect.mjs
       - name: Разбор моделью
-        continue-on-error: true
+        timeout-minutes: 12
         env:
-          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: node scripts/compose.mjs
+          CODEX_GATEWAY_BASE_URL: ${{ vars.CODEX_GATEWAY_BASE_URL }}
+          CODEX_GATEWAY_TOKEN: ${{ secrets.CODEX_GATEWAY_TOKEN }}
+          SIGNALS_GATEWAY_SSH_HOST: ${{ vars.SIGNALS_GATEWAY_SSH_HOST }}
+          SIGNALS_GATEWAY_KNOWN_HOSTS: ${{ vars.SIGNALS_GATEWAY_KNOWN_HOSTS }}
+          SIGNALS_GATEWAY_SSH_KEY: ${{ secrets.SIGNALS_GATEWAY_SSH_KEY }}
+        run: |
+          : "${CODEX_GATEWAY_TOKEN:?Set the CODEX_GATEWAY_TOKEN repository secret}"
+          : "${SIGNALS_GATEWAY_SSH_KEY:?Set the SIGNALS_GATEWAY_SSH_KEY repository secret}"
+          : "${SIGNALS_GATEWAY_SSH_HOST:?Set the SIGNALS_GATEWAY_SSH_HOST repository variable}"
+          : "${SIGNALS_GATEWAY_KNOWN_HOSTS:?Set the SIGNALS_GATEWAY_KNOWN_HOSTS repository variable}"
+          umask 077
+          ssh_dir=$(mktemp -d)
+          ssh_target="signals-gateway@$SIGNALS_GATEWAY_SSH_HOST"
+          cleanup() {
+            if [ -S "$ssh_dir/control" ]; then
+              ssh -F /dev/null -S "$ssh_dir/control" -O exit "$ssh_target" >/dev/null 2>&1 || true
+            fi
+            rm -f -- "$ssh_dir/key" "$ssh_dir/known_hosts" "$ssh_dir/control"
+            rmdir -- "$ssh_dir"
+          }
+          trap cleanup EXIT
+          printf '%s\n' "$SIGNALS_GATEWAY_SSH_KEY" > "$ssh_dir/key"
+          printf '%s\n' "$SIGNALS_GATEWAY_KNOWN_HOSTS" > "$ssh_dir/known_hosts"
+          unset SIGNALS_GATEWAY_SSH_KEY
+          ssh -F /dev/null -fNT -M -S "$ssh_dir/control" -i "$ssh_dir/key" \
+            -o BatchMode=yes -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes \
+            -o UserKnownHostsFile="$ssh_dir/known_hosts" -o ExitOnForwardFailure=yes \
+            -o ConnectTimeout=15 -o ServerAliveInterval=20 -o ServerAliveCountMax=3 \
+            -L 127.0.0.1:18088:127.0.0.1:18088 "$ssh_target"
+          node scripts/compose.mjs --check-model
+          node scripts/compose.mjs
       - name: Данные проходят проверки
         run: node scripts/check.mjs
       - name: Коммит данных
