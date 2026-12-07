@@ -1,0 +1,1592 @@
+{
+ "generated_at": "2026-12-07T07:49:27.619Z",
+ "source": {
+  "name": "clawdigest",
+  "endpoint": "/api/trending?hours=24&limit=20&category=ai",
+  "category": "ai",
+  "hours": 24,
+  "min_sources": 2
+ },
+ "search_report": [
+  {
+   "source": "youtube: sabotage kriegsführung mi6-chefin risiken",
+   "ok": true
+  },
+  {
+   "source": "tiktok: sabotage kriegsführung mi6-chefin risiken",
+   "ok": true
+  }
+ ],
+ "stories": [
+  {
+   "first_seen": "2026-12-07T02:38:14.938Z",
+   "id": "40245753",
+   "ids": [
+    "40245753",
+    "40243664",
+    "40243807",
+    "40242593"
+   ],
+   "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+   "url": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source_id": "crypto-cointelegraph",
+   "published_ts": "2026-12-07 00:57:00",
+   "story_sources": 3,
+   "score_norm": 100,
+   "related_news": [
+    {
+     "source_id": "crypto-theblock",
+     "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
+     "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823"
+    },
+    {
+     "source_id": "hn",
+     "title": "NSA Mulls Curbs on AI Cryptography Research",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-backed-cryptography-work-reuters-says"
+    },
+    {
+     "source_id": "hn",
+     "title": "NSA weighing restrictions on AI-powered cryptography work",
+     "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+    }
+   ],
+   "queries": [
+    "nsa ai-powered reuters mulls"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:M0zAN8RGUO4",
+     "url": "https://www.youtube.com/watch?v=M0zAN8RGUO4",
+     "title": "The NSA is considering broad restrictions on AI-powered cryptography work",
+     "channel": "RB Tech Brief",
+     "views": 0,
+     "age_hours": 0.11666666666666667,
+     "relevance": 0.57,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-07T02:38:18.933Z"
+  },
+  {
+   "first_seen": "2026-12-05T19:49:39.734Z",
+   "id": "40228414",
+   "ids": [
+    "40228414",
+    "40216194",
+    "40240506"
+   ],
+   "title": "YouTube to Cut Subscription Payouts for Fully AI Music",
+   "url": "https://thedefiant.io/frontier/ai/youtube-to-cut-subscription-payouts-for-fully-ai-music",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-06 17:04:26",
+   "story_sources": 2,
+   "score_norm": 99,
+   "related_news": [
+    {
+     "source_id": "x-techcrunch",
+     "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+     "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+    }
+   ],
+   "queries": [
+    "Cut Subscription Payouts",
+    "youtube cut subscription payouts"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:YhvvecSG35c",
+     "url": "https://www.youtube.com/watch?v=YhvvecSG35c",
+     "title": "YouTube Is Targeting AI Music: What You Need To Know",
+     "channel": "MoneOnDaBeat",
+     "views": 6338,
+     "age_hours": 15,
+     "relevance": 0.5,
+     "velocity": 423
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:Jh3oDbH20nI",
+     "url": "https://www.youtube.com/watch?v=Jh3oDbH20nI",
+     "title": "It's Official: YouTube Cuts Fully AI Music From Premium Royalties",
+     "channel": "AI Guerrilla",
+     "views": 5259,
+     "age_hours": 15,
+     "relevance": 0.57,
+     "velocity": 351
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:utjXpyKv1JA",
+     "url": "https://www.youtube.com/watch?v=utjXpyKv1JA",
+     "title": "YouTube Just Cut Fully AI Music Out of Subscription Payouts! EMMA AI Argues",
+     "channel": "AI Creatives Connect",
+     "views": 778,
+     "age_hours": 4,
+     "relevance": 1,
+     "velocity": 195
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:K2xZee5Ciec",
+     "url": "https://www.youtube.com/shorts/K2xZee5Ciec",
+     "title": "YouTube Cuts Fully AI Tracks Out of Music Subscription Payouts",
+     "channel": "",
+     "views": 756,
+     "age_hours": null,
+     "relevance": 0.86,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:Qcmb_Lmt5Vg",
+     "url": "https://www.youtube.com/watch?v=Qcmb_Lmt5Vg",
+     "title": "YouTube Just Cut AI Music Out of Subscription Royalties — What It Means for AI Creators",
+     "channel": "Kamal Thakulla",
+     "views": 419,
+     "age_hours": 24,
+     "relevance": 0.71,
+     "velocity": 17
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:q51Zqp_2emc",
+     "url": "https://www.youtube.com/shorts/q51Zqp_2emc",
+     "title": "YouTube Just Cut Fully AI Songs From Subscription Payouts #shorts",
+     "channel": "",
+     "views": 255,
+     "age_hours": null,
+     "relevance": 0.86,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-06T17:20:15.267Z"
+  },
+  {
+   "first_seen": "2026-12-05T00:28:25.477Z",
+   "id": "40216572",
+   "ids": [
+    "40216572",
+    "40205719"
+   ],
+   "title": "Alibaba Releases Its First Open-Weight Qwen4 Model",
+   "url": "https://thedefiant.io/frontier/ai/alibaba-releases-its-first-open-weight-qwen4-model",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-04 23:28:54",
+   "story_sources": 2,
+   "score_norm": 94,
+   "related_news": [
+    {
+     "source_id": "in-marktechpost",
+     "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
+     "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/"
+    }
+   ],
+   "queries": [
+    "Alibaba Releases Its First Open-Weight Qwen4",
+    "alibaba releases first open-weight"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:89cKduAEt6E",
+     "url": "https://www.youtube.com/shorts/89cKduAEt6E",
+     "title": "Amazon's First Open-Weight Model - Ergo, 1.1 Trillion Parameters",
+     "channel": "",
+     "views": 129,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:hjC_XiN98Dk",
+     "url": "https://www.youtube.com/shorts/hjC_XiN98Dk",
+     "title": "Alibaba releases Qwen4-35B-A3B open-weight multimodal model",
+     "channel": "",
+     "views": 83,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:XjXRYGa55Lg",
+     "url": "https://www.youtube.com/shorts/XjXRYGa55Lg",
+     "title": "Alibaba Releases Qwen4-35B-A3B, an Open 35B Model With 3B Active #Shorts",
+     "channel": "",
+     "views": 52,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:hhWINmFWrjY",
+     "url": "https://www.youtube.com/shorts/hhWINmFWrjY",
+     "title": "Qwen4 Just Dropped — Alibaba's New AI Model Is 100% FREE (Even for Business)",
+     "channel": "",
+     "views": 21,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:yZz32dkrlkI",
+     "url": "https://www.youtube.com/shorts/yZz32dkrlkI",
+     "title": "Alibaba releases open Qwen4-35B model, about 6x cheaper",
+     "channel": "",
+     "views": 20,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:nAWVYlIIq6k",
+     "url": "https://www.youtube.com/shorts/nAWVYlIIq6k",
+     "title": "Alibaba Releases Open Qwen 4 AI Model You Can Run Locally",
+     "channel": "",
+     "views": 13,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-05T06:41:14.961Z"
+  },
+  {
+   "first_seen": "2026-12-05T07:11:17.586Z",
+   "id": "40220448",
+   "ids": [
+    "40220448",
+    "40210966"
+   ],
+   "title": "Anthropic, OpenAI face formal EU probes over AI agent escapes, Bloomberg News reports",
+   "url": "https://www.thehindubusinessline.com/info-tech/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-bloomberg-news-reports/article71780009.ece",
+   "source_id": "in-businessline",
+   "published_ts": "2026-12-05 06:46:20",
+   "story_sources": 2,
+   "score_norm": 85,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Anthropic, OpenAI Face Formal EU Probes over AI Agent Escapes",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes"
+    }
+   ],
+   "queries": [
+    "anthropic openai eu bloomberg"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-05T13:20:30.396Z"
+  },
+  {
+   "first_seen": "2026-12-06T21:20:14.017Z",
+   "id": "40242846",
+   "ids": [
+    "40242846",
+    "40242995"
+   ],
+   "title": "Apple could build an App Store for AI agents",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+   "source_id": "theverge",
+   "published_ts": "2026-12-06 19:11:59",
+   "story_sources": 2,
+   "score_norm": 83,
+   "related_news": [
+    {
+     "source_id": "x-dailyai",
+     "title": "Apple weighs an App Store for AI agents to protect its cut",
+     "url": "https://dailyai.com/2026/12/apple-weighs-an-app-store-for-ai-agents-to-protect-its-cut/"
+    }
+   ],
+   "queries": [
+    "apple store could build"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:sZLjnT60alQ",
+     "url": "https://www.youtube.com/shorts/sZLjnT60alQ",
+     "title": "The Apple Store Theory!",
+     "channel": "",
+     "views": 6900,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:mbwjmZTdg5I",
+     "url": "https://www.youtube.com/watch?v=mbwjmZTdg5I",
+     "title": "Claude Just Killed the App Store",
+     "channel": "Elisa AI",
+     "views": 11189,
+     "age_hours": 72,
+     "relevance": 0.5,
+     "velocity": 155
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:eDrrZhSyOaU",
+     "url": "https://www.youtube.com/shorts/eDrrZhSyOaU",
+     "title": "Apple Reportedly Weighs an App Store for AI Agents (Not Confirmed)",
+     "channel": "",
+     "views": 184,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:2km1SuACLnc",
+     "url": "https://www.youtube.com/shorts/2km1SuACLnc",
+     "title": "Apple Might Change the App Store Forever 👀",
+     "channel": "",
+     "views": 66,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:h6Tew9rGewI",
+     "url": "https://www.youtube.com/shorts/h6Tew9rGewI",
+     "title": "Apple discusses creating a new app store for AI agents",
+     "channel": "",
+     "views": 6,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:rwWGifWTvl0",
+     "url": "https://www.youtube.com/shorts/rwWGifWTvl0",
+     "title": "Apple is internally discussing a dedicated app store for AI assistants",
+     "channel": "",
+     "views": 5,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-07T03:39:44.303Z"
+  },
+  {
+   "first_seen": "2026-12-04T18:39:11.203Z",
+   "id": "40211611",
+   "ids": [
+    "40211611",
+    "40208868"
+   ],
+   "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
+   "url": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
+   "source_id": "crypto-theblock",
+   "published_ts": "2026-12-04 18:22:11",
+   "story_sources": 2,
+   "score_norm": 78,
+   "related_news": [
+    {
+     "source_id": "crypto-decrypt",
+     "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
+     "url": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks"
+    }
+   ],
+   "queries": [
+    "Standard Chartered",
+    "standard chartered 2030 halves"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:b2vQHLvFwX8",
+     "url": "https://www.youtube.com/shorts/b2vQHLvFwX8",
+     "title": "Standard Chartered halves its bitcoin price targets",
+     "channel": "",
+     "views": 312,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Dmb_xy2twEc",
+     "url": "https://www.youtube.com/shorts/Dmb_xy2twEc",
+     "title": "Standard Chartered Halves Its Bitcoin Targets Over Quantum Risk",
+     "channel": "",
+     "views": 227,
+     "age_hours": null,
+     "relevance": 0.86,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:ZPYjYTU3Y1k",
+     "url": "https://www.youtube.com/shorts/ZPYjYTU3Y1k",
+     "title": "Standard Chartered Cuts Bitcoin Forecasts, Citing Quantum and AI Security Risks",
+     "channel": "",
+     "views": 43,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-05T13:20:37.268Z"
+  },
+  {
+   "first_seen": "2026-12-05T19:49:39.734Z",
+   "id": "40228371",
+   "ids": [
+    "40228371",
+    "40225162"
+   ],
+   "title": "MI6 Chief Warns of AI Risks to Infrastructure and Cryptography",
+   "url": "https://thedefiant.io/frontier/ai/mi6-chief-warns-of-ai-risks-to-infrastructure-and-cryptography",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-05 18:58:16",
+   "story_sources": 2,
+   "score_norm": 69,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "MI6 chief warns of catastrophic risks of AI",
+     "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning"
+    }
+   ],
+   "queries": [
+    "MI6 Chief Warns",
+    "mi6 chief warns risks"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:TLtVoMH6ZIY",
+     "url": "https://www.youtube.com/watch?v=TLtVoMH6ZIY",
+     "title": "MI6 chief warns of ‘potentially catastrophic’ impact of AI",
+     "channel": "LBC",
+     "views": 82997,
+     "age_hours": 22,
+     "relevance": 0.57,
+     "velocity": 3773
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:wvEwltS9ebI",
+     "url": "https://www.youtube.com/watch?v=wvEwltS9ebI",
+     "title": "MI6 CHIEF WARNS OF CATASTROPHIC AI RISKS, IRAN CLAIMS U.S. NAVY DRONE CAPTURE AFTER F-16 CRASH",
+     "channel": "Mario Nawfal",
+     "views": 68643,
+     "age_hours": 21,
+     "relevance": 0.71,
+     "velocity": 3269
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:nyJrFWq7xy0",
+     "url": "https://www.youtube.com/watch?v=nyJrFWq7xy0",
+     "title": "MI6 chief warns of 'potentially catastrophic' AI risks and cyber threats",
+     "channel": "euronews",
+     "views": 6808,
+     "age_hours": 5,
+     "relevance": 0.71,
+     "velocity": 1362
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:FNWo6WQr3bU",
+     "url": "https://www.youtube.com/watch?v=FNWo6WQr3bU",
+     "title": "Britain’s MI6 chief warns of “potentially catastrophic risks” from AI",
+     "channel": "Global News",
+     "views": 26419,
+     "age_hours": 21,
+     "relevance": 0.71,
+     "velocity": 1258
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:4FAzOOfS-yQ",
+     "url": "https://www.youtube.com/watch?v=4FAzOOfS-yQ",
+     "title": "MI6 Chief Warns of Potentially Catastrophic AI Threats!",
+     "channel": "Silver Fox Hot Takes",
+     "views": 553,
+     "age_hours": 1,
+     "relevance": 0.57,
+     "velocity": 553
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:XUzbD5ImTyA",
+     "url": "https://www.youtube.com/watch?v=XUzbD5ImTyA",
+     "title": "WATCH! MI6 Chief Warns of AI Risks, Russia’s Escalating Operations At Doha Forum 2026",
+     "channel": "ANI News",
+     "views": 7996,
+     "age_hours": 22,
+     "relevance": 0.71,
+     "velocity": 363
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-06T14:35:33.968Z"
+  },
+  {
+   "first_seen": "2026-12-05T10:35:43.401Z",
+   "id": "40222343",
+   "ids": [
+    "40222343",
+    "40214603",
+    "40228832"
+   ],
+   "title": "OpenAI tells staff revenue is now its North Star before IPO",
+   "url": "https://dailyai.com/2026/12/openai-tells-staff-revenue-is-now-its-north-star-before-ipo/",
+   "source_id": "x-dailyai",
+   "published_ts": "2026-12-05 18:02:04",
+   "story_sources": 2,
+   "score_norm": 65,
+   "related_news": [
+    {
+     "source_id": "in-businessline",
+     "title": "OpenAI tells staff to target revenue as ‘North Star’ before IPO",
+     "url": "https://www.thehindubusinessline.com/info-tech/openai-tells-staff-to-target-revenue-as-north-star-before-ipo/article71780012.ece"
+    }
+   ],
+   "queries": [
+    "North Star",
+    "openai north star ipo"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:JuSRyuPzWy4",
+     "url": "https://www.youtube.com/watch?v=JuSRyuPzWy4",
+     "title": "OpenAI Tells Staff to Target Revenue as ‘North Star’ Before IPO",
+     "channel": "Bloomberg Podcasts",
+     "views": 9723,
+     "age_hours": 24,
+     "relevance": 1,
+     "velocity": 405
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:HNzo12BKHxI",
+     "url": "https://www.youtube.com/watch?v=HNzo12BKHxI",
+     "title": "US Stocks Tumble as OpenAI Tells Staff to Target Revenue",
+     "channel": "Bloomberg Podcasts",
+     "views": 2212,
+     "age_hours": 24,
+     "relevance": 0.57,
+     "velocity": 92
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:27XikQlUaLo",
+     "url": "https://www.youtube.com/watch?v=27XikQlUaLo",
+     "title": "Bloomberg Businessweek Daily Podcast: OpenAI Tells Staff to Target Revenue",
+     "channel": "Bloomberg Podcasts",
+     "views": 1693,
+     "age_hours": 24,
+     "relevance": 0.57,
+     "velocity": 71
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:tJ8-gxVd8nY",
+     "url": "https://www.youtube.com/watch?v=tJ8-gxVd8nY",
+     "title": "OpenAI Tells Staff to Target Revenue as ‘North Star’ | Bloomberg Businessweek",
+     "channel": "Bloomberg Podcasts",
+     "views": 1266,
+     "age_hours": 24,
+     "relevance": 0.86,
+     "velocity": 53
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:svGbt0lGAXI",
+     "url": "https://www.youtube.com/watch?v=svGbt0lGAXI",
+     "title": "OpenAI's New North Star Is Revenue, Not Users — Inside the 2027 IPO Memo",
+     "channel": "Kamal Thakulla",
+     "views": 1,
+     "age_hours": 8,
+     "relevance": 0.71,
+     "velocity": 0
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:9a7nHL_T01w",
+     "url": "https://www.youtube.com/watch?v=9a7nHL_T01w",
+     "title": "Ahead of IPO, revenue replaces user growth as North Star - OpenAI | Dec 5, 2026",
+     "channel": "Stocks News Daily",
+     "views": 3,
+     "age_hours": 14,
+     "relevance": 0.71,
+     "velocity": 0
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-06T05:11:20.714Z"
+  },
+  {
+   "first_seen": "2026-12-04T11:49:41.194Z",
+   "id": "40203924",
+   "ids": [
+    "40203924",
+    "40200810"
+   ],
+   "title": "NSA asked OpenAI and Anthropic to pause cryptography research",
+   "url": "https://dailyai.com/2026/12/nsa-asked-openai-and-anthropic-to-pause-cryptography-research/",
+   "source_id": "x-dailyai",
+   "published_ts": "2026-12-04 08:03:13",
+   "story_sources": 2,
+   "score_norm": 63,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "NSA reportedly asks OpenAI and Anthropic to pause cryptography research",
+     "url": "https://vectorwire.ai/article/national-security-agency-reportedly-asks-openai-and-anthropic-to-pause-cryptogra-2bc64d"
+    }
+   ],
+   "queries": [
+    "nsa openai anthropic asked"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:kRysIpj70lI",
+     "url": "https://www.youtube.com/shorts/kRysIpj70lI",
+     "title": "The NSA asked OpenAI and Anthropic to pause crypto research",
+     "channel": "",
+     "views": 205,
+     "age_hours": null,
+     "relevance": 0.86,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:iddUYctI2HI",
+     "url": "https://www.youtube.com/shorts/iddUYctI2HI",
+     "title": "NSA Reportedly Told OpenAI and Anthropic to Pause Encryption Research",
+     "channel": "",
+     "views": 32,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:J5wiw3Y0uQc",
+     "url": "https://www.youtube.com/shorts/J5wiw3Y0uQc",
+     "title": "The NSA asked OpenAI and Anthropic to pause crypto research (NYT)",
+     "channel": "",
+     "views": 12,
+     "age_hours": null,
+     "relevance": 0.86,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:jUbJSoiP_l4",
+     "url": "https://www.youtube.com/shorts/jUbJSoiP_l4",
+     "title": "NSA Asks OpenAI, Anthropic to Pause Encryption Research",
+     "channel": "",
+     "views": 7,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:-849NbFTP0k",
+     "url": "https://www.youtube.com/shorts/-849NbFTP0k",
+     "title": "Google Microsoft Anthropic and OpenAI join NSA to push Post-Quantum Cryptography",
+     "channel": "",
+     "views": 6,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:MDigLc6E2Fg",
+     "url": "https://www.youtube.com/shorts/MDigLc6E2Fg",
+     "title": "The NSA reportedly asked Anthropic and OpenAI to pause cryptography research",
+     "channel": "",
+     "views": 0,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-05T06:41:18.489Z"
+  },
+  {
+   "first_seen": "2026-12-05T23:20:15.645Z",
+   "id": "40230690",
+   "ids": [
+    "40230690",
+    "40226937"
+   ],
+   "title": "Quoting Joint statement from OpenAI and Anthropic",
+   "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+   "source_id": "simonw",
+   "published_ts": "2026-12-05 18:13:53",
+   "story_sources": 2,
+   "score_norm": 62,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    }
+   ],
+   "queries": [
+    "Quoting Joint",
+    "quoting joint openai anthropic"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:NTq6EuRSBW4",
+     "url": "https://www.youtube.com/shorts/NTq6EuRSBW4",
+     "title": "Anthropic + OpenAI's cryptography statement, explained in 3 minutes #shorts #anthropic #openai",
+     "channel": "",
+     "views": 180,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:6Y-_W8Uh_RU",
+     "url": "https://www.youtube.com/shorts/6Y-_W8Uh_RU",
+     "title": "Anthropic and OpenAI find cryptography weaknesses: joint statement, post-quantum by 2027",
+     "channel": "",
+     "views": 133,
+     "age_hours": null,
+     "relevance": 0.8,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Eiq6cBzW59M",
+     "url": "https://www.youtube.com/shorts/Eiq6cBzW59M",
+     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography #Shorts",
+     "channel": "",
+     "views": 8,
+     "age_hours": null,
+     "relevance": 0.8,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:7L8F6j0GuSA",
+     "url": "https://www.youtube.com/shorts/7L8F6j0GuSA",
+     "title": "Anthropic & OpenAI Cryptography Statement + OpenSSH P-384 #Shorts",
+     "channel": "",
+     "views": 4,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-06T11:35:38.446Z"
+  },
+  {
+   "first_seen": "2026-12-04T14:36:29.353Z",
+   "id": "40206578",
+   "ids": [
+    "40206578",
+    "40201055",
+    "40195531"
+   ],
+   "title": "Google launched AI tool Pillowfort for creating 2D and 3D games: how it works",
+   "url": "https://en.ain.ua/2026/12/04/google-launched-ai-tool-pillowfort-for-creating-2d-and-3d-games/",
+   "source_id": "cee-ain",
+   "published_ts": "2026-12-04 07:56:17",
+   "story_sources": 2,
+   "score_norm": 62,
+   "related_news": [
+    {
+     "source_id": "in-techgenyz",
+     "title": "Google Pillowfort: Create 2D and 3D Games With AI",
+     "url": "https://techgenyz.com/pillowfort-ai-game-creation/"
+    }
+   ],
+   "queries": [
+    "3D Games With",
+    "google pillowfort create 2d"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:VwQQDwV4VPE",
+     "url": "https://www.youtube.com/shorts/VwQQDwV4VPE",
+     "title": "Why 3D is easier than 2D",
+     "channel": "",
+     "views": 2700,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:b-imrb79oUI",
+     "url": "https://www.youtube.com/watch?v=b-imrb79oUI",
+     "title": "รีวิว Google Pillowfort AI สร้างเกมใหม่จาก Google Labs ไม่ต้องเขียนโค้ดก็ทำเกม 3D ได้!",
+     "channel": "2noobs",
+     "views": 1133,
+     "age_hours": 17,
+     "relevance": 0.57,
+     "velocity": 67
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:-cSoeheynPg",
+     "url": "https://www.youtube.com/shorts/-cSoeheynPg",
+     "title": "Google Pillowfort: Make a Game With AI",
+     "channel": "",
+     "views": 1200,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:18NJUEWksx4",
+     "url": "https://www.youtube.com/watch?v=18NJUEWksx4",
+     "title": "Google Pillowfort: Create 2D & 3D Games with AI in Minutes!",
+     "channel": "IT Support",
+     "views": 796,
+     "age_hours": 24,
+     "relevance": 1,
+     "velocity": 33
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:UG2cG2IYnak",
+     "url": "https://www.youtube.com/shorts/UG2cG2IYnak",
+     "title": "Google's New AI Game Builder Pillowfort Lets You Make 2D and 3D Games With Prompts",
+     "channel": "",
+     "views": 825,
+     "age_hours": null,
+     "relevance": 0.86,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:QR97OsC24kc",
+     "url": "https://www.youtube.com/shorts/QR97OsC24kc",
+     "title": "🔥 Google Pillowfort Turns Sketches Into Playable 2D and 3D Games #AINews",
+     "channel": "",
+     "views": 155,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-05T03:13:06.640Z"
+  },
+  {
+   "first_seen": "2026-12-04T18:49:38.296Z",
+   "id": "40203822",
+   "ids": [
+    "40203822",
+    "40211747"
+   ],
+   "title": "If Character.AI is sold, who protects the private chats of its global users?",
+   "url": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+   "source_id": "gl-restofworld",
+   "published_ts": "2026-12-04 11:00:00",
+   "story_sources": 2,
+   "score_norm": 61,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "If Character.AI is sold, who protects the private chats of its global users?",
+     "url": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/"
+    }
+   ],
+   "queries": [
+    "If Character.AI",
+    "if character.ai sold protects"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:raqWCaHeCr8",
+     "url": "https://www.youtube.com/shorts/raqWCaHeCr8",
+     "title": "Character.AI Sold Out Of Bankruptcy",
+     "channel": "",
+     "views": 155,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:NUvWb1Zh42I",
+     "url": "https://www.youtube.com/shorts/NUvWb1Zh42I",
+     "title": "Character.AI Was Just Sold for $32M. Your Chats Go With It #characterai",
+     "channel": "",
+     "views": 134,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:OmdI0DxEOBk",
+     "url": "https://www.youtube.com/shorts/OmdI0DxEOBk",
+     "title": "Character.AI's Auctioning Private Chats",
+     "channel": "",
+     "views": 48,
+     "age_hours": null,
+     "relevance": 0.75,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Qu9K9QFi_7E",
+     "url": "https://www.youtube.com/shorts/Qu9K9QFi_7E",
+     "title": "Bankrupt Character.AI Just Auctioned 21M Private Chats",
+     "channel": "",
+     "views": 48,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:ndbimkwII88",
+     "url": "https://www.youtube.com/shorts/ndbimkwII88",
+     "title": "Character.AI Sold 21M Private Chats for $0.47",
+     "channel": "",
+     "views": 25,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:CKcftl7hDK8",
+     "url": "https://www.youtube.com/shorts/CKcftl7hDK8",
+     "title": "Character.AI sold for $32M+ — and your chats go with it #Shorts",
+     "channel": "",
+     "views": 9,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-05T07:21:48.578Z"
+  },
+  {
+   "first_seen": "2026-12-06T08:49:13.228Z",
+   "id": "40235428",
+   "ids": [
+    "40235428",
+    "40221477"
+   ],
+   "title": "Binance launches $10 million program to help crypto prepare for AI-driven encryption threats",
+   "url": "https://indianexpress.com/article/technology/tech-news-technology/binance-launches-10-million-program-to-help-crypto-prepare-for-ai-driven-encryption-threats-10993586/",
+   "source_id": "in-express-tech",
+   "published_ts": "2026-12-06 03:25:26",
+   "story_sources": 2,
+   "score_norm": 60,
+   "related_news": [
+    {
+     "source_id": "in-businessline",
+     "title": "Binance launches $10 million program to help crypto prepare for AI-driven encryption threats",
+     "url": "https://www.thehindubusinessline.com/money-and-banking/cryptocurrency/binance-launches-10-million-program-to-help-crypto-prepare-for-ai-driven-encryption-threats/article71780364.ece"
+    }
+   ],
+   "queries": [
+    "binance 10 ai-driven launches"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:q8g-U98GA5w",
+     "url": "https://www.youtube.com/watch?v=q8g-U98GA5w",
+     "title": "Binance Launches $10 Million Program to Address AI Encryption Threats",
+     "channel": "manypress",
+     "views": 63,
+     "age_hours": 9,
+     "relevance": 0.78,
+     "velocity": 7
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-06T08:49:20.774Z"
+  },
+  {
+   "first_seen": "2026-12-04T10:49:41.011Z",
+   "id": "40203021",
+   "ids": [
+    "40203021",
+    "40198087"
+   ],
+   "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
+   "url": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
+   "source_id": "in-marktechpost",
+   "published_ts": "2026-12-04 08:17:08",
+   "story_sources": 2,
+   "score_norm": 60,
+   "related_news": [
+    {
+     "source_id": "sea-techinasia",
+     "title": "Google releases MedGemma 2, open AI model for clinical apps",
+     "url": "https://www.techinasia.com/news/google-releases-medgemma-2-open-ai-model-clinical-apps"
+    }
+   ],
+   "queries": [
+    "Releases MedGemma 2",
+    "google releases medgemma open"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:KfjOqvJyzXk",
+     "url": "https://www.youtube.com/shorts/KfjOqvJyzXk",
+     "title": "MedGemma 2: Google’s Medical AI That Runs on a Phone",
+     "channel": "",
+     "views": 3100,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:we8rXRgxHXI",
+     "url": "https://www.youtube.com/shorts/we8rXRgxHXI",
+     "title": "Google’s Medical AI Can Run on Your Phone (MedGemma 2)",
+     "channel": "",
+     "views": 1000,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:xkGRlMEIsnE",
+     "url": "https://www.youtube.com/shorts/xkGRlMEIsnE",
+     "title": "MedGemma 2: Google's Offline Medical AI",
+     "channel": "",
+     "views": 260,
+     "age_hours": null,
+     "relevance": 0.8,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:MjqtmSKPKzs",
+     "url": "https://www.youtube.com/watch?v=MjqtmSKPKzs",
+     "title": "Google's New Medical AI Shows Its Sources. Can You Trust It? (MedGemma 2)",
+     "channel": "AI John",
+     "views": 21,
+     "age_hours": 5,
+     "relevance": 0.5,
+     "velocity": 4
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:AgzZl-V4E4I",
+     "url": "https://www.youtube.com/shorts/AgzZl-V4E4I",
+     "title": "NEW: Google just dropped MedGemma 2",
+     "channel": "",
+     "views": 137,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:RRhpG4YM_DQ",
+     "url": "https://www.youtube.com/shorts/RRhpG4YM_DQ",
+     "title": "MedGemma 2: Google's Open Health AI Model Can Run Offline on Phones",
+     "channel": "",
+     "views": 134,
+     "age_hours": null,
+     "relevance": 0.56,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-04T23:20:24.989Z"
+  },
+  {
+   "first_seen": "2026-12-05T21:09:19.782Z",
+   "id": "40229230",
+   "ids": [
+    "40229230",
+    "40222945"
+   ],
+   "title": "MI6 chief wants crisis hotlines with China and AI testing before release",
+   "url": "https://thenextweb.com/news/mi6-chief-ai-crisis-hotlines-china-testing-before-release",
+   "source_id": "eu-tnw",
+   "published_ts": "2026-12-05 17:30:45",
+   "story_sources": 2,
+   "score_norm": 57,
+   "related_news": [
+    {
+     "source_id": "x-dailyai",
+     "title": "MI6 chief calls for AI crisis hotlines with China",
+     "url": "https://dailyai.com/2026/12/mi6-chief-calls-for-ai-crisis-hotlines-with-china/"
+    }
+   ],
+   "queries": [
+    "mi6 china chief wants"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:SEcJQ89KWhw",
+     "url": "https://www.youtube.com/watch?v=SEcJQ89KWhw",
+     "title": "MI6 Chief Wants AI Crisis Hotlines With China — 'The Peril Is Real' | Ultra GamerZ",
+     "channel": "Ultra GamerZ",
+     "views": 81,
+     "age_hours": 15,
+     "relevance": 0.78,
+     "velocity": 5
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-06T09:21:54.901Z"
+  },
+  {
+   "first_seen": "2026-12-06T01:12:56.368Z",
+   "id": "40224329",
+   "ids": [
+    "40224329",
+    "40231842"
+   ],
+   "title": "AI Makes Breakthroughs in Cryptography",
+   "url": "https://www.lesswrong.com/posts/E8xAPWLcsemKeenMm/ai-makes-breakthroughs-in-cryptography",
+   "source_id": "lesswrong-feed",
+   "published_ts": "2026-12-05 13:10:52",
+   "story_sources": 2,
+   "score_norm": 50,
+   "related_news": [
+    {
+     "source_id": "x-thezvi-substack",
+     "title": "AI Makes Breakthroughs in Cryptography",
+     "url": "https://thezvi.substack.com/p/ai-makes-breakthroughs-in-cryptography"
+    }
+   ],
+   "queries": [
+    "Makes Breakthroughs",
+    "makes breakthroughs cryptography ai"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "с борда",
+     "id": "youtube:-oA6oLxWpJg",
+     "url": "https://www.youtube.com/watch?v=-oA6oLxWpJg",
+     "title": "Insane AI Breakthroughs Nobody Is Talking About",
+     "channel": "@mreflow",
+     "views": 244000,
+     "age_hours": 408.7507547222222,
+     "relevance": 0.5,
+     "velocity": 597
+    },
+    {
+     "platform": "youtube",
+     "kind": "с борда",
+     "id": "youtube:umGZrkyTRtw",
+     "url": "https://www.youtube.com/watch?v=umGZrkyTRtw",
+     "title": "11 AI Breakthroughs You Didn’t Know Existed",
+     "channel": "@mreflow",
+     "views": 154000,
+     "age_hours": 1080.7431002777778,
+     "relevance": 0.5,
+     "velocity": 142
+    },
+    {
+     "platform": "youtube",
+     "kind": "с борда",
+     "id": "youtube:C4Sq3Rot8FU",
+     "url": "https://www.youtube.com/watch?v=C4Sq3Rot8FU",
+     "title": "AI Labs Warn Race Makes Breach ‘Inevitable’",
+     "channel": "@aiexplained-official",
+     "views": 148000,
+     "age_hours": 1296.5776438888888,
+     "relevance": 0.5,
+     "velocity": 114
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:11gHiyeJv4A",
+     "url": "https://www.youtube.com/shorts/11gHiyeJv4A",
+     "title": "Did Anthropic's AI Just Break Cryptography? 21 Experts Won't Say Yet",
+     "channel": "",
+     "views": 3500,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:UYV2sTCIpqQ",
+     "url": "https://www.youtube.com/shorts/UYV2sTCIpqQ",
+     "title": "AI Is Cracking Cryptography. What's Really at Risk?",
+     "channel": "",
+     "views": 234,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:DfzSQ7V7pYU",
+     "url": "https://www.youtube.com/watch?v=DfzSQ7V7pYU",
+     "title": "AI Makes Breakthroughs in Cryptography",
+     "channel": "AskwhoCasts AI",
+     "views": 104,
+     "age_hours": 17,
+     "relevance": 1,
+     "velocity": 6
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-06T07:21:40.951Z"
+  },
+  {
+   "first_seen": "2026-12-06T19:20:05.134Z",
+   "id": "40241974",
+   "ids": [
+    "40241974",
+    "40238617"
+   ],
+   "title": "Sabotage und kognitive Kriegsführung: MI6-Chefin warnt vor „potenziell katastrophalen Risiken“ durch KI",
+   "url": "https://t3n.de/news/sabotage-und-kognitive-kriegsfuehrung-mi6-chefin-warnt-vor-potenziell-katastrophalen-risiken-durch-ki-1777187/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+   "source_id": "eu-t3n",
+   "published_ts": "2026-12-06 18:03:42",
+   "story_sources": 2,
+   "score_norm": 48,
+   "related_news": [
+    {
+     "source_id": "eu-golem",
+     "title": "Britischer Geheimdienst: MI6-Chefin warnt vor \"katastrophalen Risiken\" durch KI",
+     "url": "https://www.golem.de/news/britischer-geheimdienst-mi6-chefin-warnt-vor-katastrophalen-risiken-durch-ki-2612-216057.html"
+    }
+   ],
+   "queries": [
+    "sabotage kriegsführung mi6-chefin risiken"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-07T07:49:31.327Z"
+  },
+  {
+   "first_seen": "2026-12-06T17:49:25.991Z",
+   "id": "40240775",
+   "ids": [
+    "40240775",
+    "40240882"
+   ],
+   "title": "[Linkpost] The NSA's secret scramble to slow down AI",
+   "url": "https://www.lesswrong.com/posts/8YLBJRg7iJGcwGXb3/linkpost-the-nsa-s-secret-scramble-to-slow-down-ai",
+   "source_id": "lesswrong-feed",
+   "published_ts": "2026-12-06 17:20:25",
+   "story_sources": 2,
+   "score_norm": 48,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "The NSA's scramble to slow down AI",
+     "url": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models"
+    }
+   ],
+   "queries": [
+    "Linkpost The NSA's",
+    "nsa linkpost secret scramble"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-07T06:54:13.675Z"
+  },
+  {
+   "first_seen": "2026-12-05T20:35:41.329Z",
+   "id": "40228825",
+   "ids": [
+    "40228825",
+    "40228624",
+    "40240619",
+    "40237718"
+   ],
+   "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+   "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source_id": "crypto-cointelegraph",
+   "published_ts": "2026-12-06 07:40:00",
+   "story_sources": 2,
+   "score_norm": 44,
+   "related_news": [
+    {
+     "source_id": "crypto-decrypt",
+     "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+     "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai"
+    }
+   ],
+   "queries": [
+    "AI-Found Cryptography Weaknesses Not",
+    "ai-found cryptography weaknesses not"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:E7pbwpbXFFU",
+     "url": "https://www.youtube.com/shorts/E7pbwpbXFFU",
+     "title": "OpenAI and Anthropic AI found weaknesses in internet cryptography",
+     "channel": "",
+     "views": 994,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:CN2i1oJvLG4",
+     "url": "https://www.youtube.com/shorts/CN2i1oJvLG4",
+     "title": "Anthropic and OpenAI Say AI Found Weaknesses in Internet Cryptography",
+     "channel": "",
+     "views": 373,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:BC6n1B9HNyc",
+     "url": "https://www.youtube.com/shorts/BC6n1B9HNyc",
+     "title": "OpenAI and Anthropic find cryptography weaknesses, no immediate threat",
+     "channel": "",
+     "views": 61,
+     "age_hours": null,
+     "relevance": 0.75,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:A4i9TLcfYsw",
+     "url": "https://www.youtube.com/shorts/A4i9TLcfYsw",
+     "title": "OpenAI and Anthropic claim AI tests found cryptography weaknesses",
+     "channel": "",
+     "views": 33,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:b4OZtPbKPFM",
+     "url": "https://www.youtube.com/shorts/b4OZtPbKPFM",
+     "title": "The Labs Confirm the Crypto Warning: Anthropic and OpenAI Found Weaknesses in Internet Cryptography",
+     "channel": "",
+     "views": 31,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:dPTQudJO7vk",
+     "url": "https://www.youtube.com/shorts/dPTQudJO7vk",
+     "title": "Anthropic and OpenAI: AI Models Found Weaknesses in Today's Cryptography",
+     "channel": "",
+     "views": 14,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-07T03:15:29.880Z"
+  },
+  {
+   "first_seen": "2026-12-05T15:49:28.995Z",
+   "id": "40219482",
+   "ids": [
+    "40219482",
+    "40225954"
+   ],
+   "title": "US chip curbs slow Asia AI data center financing",
+   "url": "https://www.techinasia.com/news/chip-curbs-slow-asia-ai-data-center-financing",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-05 02:11:26",
+   "story_sources": 2,
+   "score_norm": 42,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
+     "url": "https://www.reuters.com/business/finance/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing-2026-12-04/"
+    }
+   ],
+   "queries": [
+    "us asia chip curbs"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:OWwpI3Flvxc",
+     "url": "https://www.youtube.com/watch?v=OWwpI3Flvxc",
+     "title": "Analyst warns US chip curbs could complicate data centre projects in Southeast Asia",
+     "channel": "CNA",
+     "views": 11227,
+     "age_hours": 72,
+     "relevance": 0.56,
+     "velocity": 156
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-05T22:09:30.018Z"
+  }
+ ]
+}
