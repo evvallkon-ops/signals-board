@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T08:44:01.927Z",
+ "generated_at": "2026-12-07T08:49:19.785Z",
  "window_days": 7,
  "theme": "AI-native",
  "digest": [
@@ -93,7 +93,7 @@
    "fresh": 6
   }
  ],
- "summary": "За 7 дней в TikTok больше всего просмотров в этом срезе у поста о новой угрозе с призывом обновить браузер – 1,1 млн; пост о контроле доступа AI-агентов набрал 141,8 тыс. Ролик о двух бесплатных навыках Claude для текста набрал 892 просмотра. На YouTube лидируют заголовок о правилах работы с AI от инженера SpaceX (≈326 тыс.) и предупреждение о дизайне с Claude (≈224 тыс.). Заголовок о практиках инженеров Anthropic набрал ≈7 тыс.",
+ "summary": "В этом срезе за 7 дней заметны темы работы с AI-инструментами, доступа агентов к данным и цифровой безопасности. В TikTok пост о новой угрозе набрал 1,1 млн просмотров, об oversight AI-агентов – 141 900, а о двух навыках Claude для текста – 892. На YouTube ролик о создании продуктов с AI набрал около 327 тыс. просмотров, о дизайне с Claude – около 224 тыс., о подходах инженеров Anthropic – около 7,1 тыс.",
  "signals": [
   {
    "id": "tiktok:7714961493451607310",
@@ -117,10 +117,10 @@
    },
    "media": "data/media/tiktok-67eaf02d354c.jpg",
    "first_seen": "2026-12-07T08:44:01.927Z",
-   "picked": true,
-   "why": "Подпись связывает срочную новость с конкретными действиями для зрителя.",
-   "remake": "Разобрать свежую AI-угрозу: что известно по сообщению и какие действия из него следуют.",
-   "about": "Подпись сообщает о новой угрозе, раскрытой 2 декабря, и ожидаемых обновлениях. Автор советует пользоваться Signal и iMessage и обновлять браузер; характер угрозы не указан."
+   "why": "Подпись связывает срочную новость с конкретными советами по безопасности.",
+   "remake": "Разобрать свежий риск при работе с AI и дать короткий список действий для пользователя.",
+   "about": "Подпись сообщает о новой угрозе, раскрытой 2 декабря, и ожидаемых обновлениях. Автор советует пользоваться Signal и iMessage и обновлять браузер; характер угрозы не указан.",
+   "picked": true
   },
   {
    "id": "youtube:M7DZS0WnrGA",
@@ -129,8 +129,8 @@
    "person": "nateherk",
    "url": "https://www.youtube.com/watch?v=M7DZS0WnrGA",
    "title": "SpaceX Engineer Explains: The New Rules of Building With AI",
-   "posted_at": "2026-12-06T08:43:05.937Z",
-   "popularity": 326000,
+   "posted_at": "2026-12-06T08:48:23.913Z",
+   "popularity": 327000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -143,10 +143,10 @@
    },
    "media": "data/media/youtube-8b9fdb5a313e.jpg",
    "first_seen": "2026-12-07T08:44:01.927Z",
-   "picked": true,
-   "why": "Заголовок сочетает авторитет инженера SpaceX и обещание новых правил.",
-   "remake": "Попросить опытного разработчика сформулировать свои правила создания продуктов с AI.",
-   "about": "По заголовку инженер SpaceX объясняет новые правила создания чего-либо с AI. Сами правила в подписи не названы."
+   "why": "Заголовок обещает новые правила создания продуктов с AI через опыт инженера SpaceX.",
+   "remake": "Сформулировать правила разработки AI-native продукта через опыт конкретного специалиста.",
+   "about": "По заголовку инженер SpaceX объясняет новые правила создания чего-либо с AI. Сами правила в подписи не названы.",
+   "picked": true
   },
   {
    "id": "youtube:N-vO8lhdxS4",
@@ -155,7 +155,7 @@
    "person": "chase-h-ai",
    "url": "https://www.youtube.com/watch?v=N-vO8lhdxS4",
    "title": "Seriously, Watch This Before You Design Anything With Claude Again",
-   "posted_at": "2026-11-30T08:43:58.596Z",
+   "posted_at": "2026-11-30T08:49:16.456Z",
    "popularity": 224000,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -169,10 +169,10 @@
    },
    "media": "data/media/youtube-799215f83379.jpg",
    "first_seen": "2026-12-07T08:44:01.927Z",
-   "picked": true,
-   "why": "Заголовок предупреждает о возможной ошибке перед привычным действием.",
-   "remake": "Показать, что стоит проверить перед следующим проектом дизайна с Claude.",
-   "about": "Заголовок призывает посмотреть ролик перед тем, как снова заниматься дизайном с Claude. Причина в подписи не раскрыта."
+   "why": "Заголовок обращается к зрителю перед его следующим действием – дизайном с Claude.",
+   "remake": "Показать, что стоит проверить перед следующим этапом работы над AI-native продуктом.",
+   "about": "Заголовок призывает посмотреть ролик перед тем, как снова заниматься дизайном с Claude. Причина в подписи не раскрыта.",
+   "picked": true
   },
   {
    "id": "tiktok:7715151612293139743",
@@ -182,7 +182,7 @@
    "url": "https://www.tiktok.com/@rileybrown.ai/video/7715151612293139743",
    "title": "#ad Giving an AI agent access to your inbox takes one click. When every team at a company starts doing that, how do you keep track of which agents can see what? Even smart agents need oversight. In th",
    "posted_at": "2026-12-03T18:48:35.000Z",
-   "popularity": 141800,
+   "popularity": 141900,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": 640300
@@ -196,10 +196,10 @@
    },
    "media": "data/media/tiktok-6b6ca29d46c6.jpg",
    "first_seen": "2026-12-07T08:44:01.927Z",
-   "picked": true,
-   "why": "Подпись начинает с простого действия и переводит его в вопрос контроля доступа в команде.",
-   "remake": "На примере подключения агента к почте показать, какие разрешения команде нужно отслеживать.",
-   "about": "Рекламная подпись поднимает вопрос контроля доступа AI-агентов к почте, когда их подключают разные команды компании. Текст обрывается."
+   "why": "Подпись начинает с простого действия и расширяет его до вопроса о доступах агентов в компании.",
+   "remake": "Начать с одного подключения AI-агента, затем показать, как учитывать его доступы при росте команды.",
+   "about": "Рекламная подпись поднимает вопрос контроля доступа AI-агентов к почте, когда их подключают разные команды компании. Текст обрывается.",
+   "picked": true
   },
   {
    "id": "tiktok:7715866788990373133",
@@ -223,10 +223,10 @@
    },
    "media": "data/media/tiktok-731d2bacebcc.jpg",
    "first_seen": "2026-12-07T08:44:01.927Z",
-   "picked": true,
-   "why": "Подпись обещает два бесплатных инструмента и результат «до/после».",
-   "remake": "Пропустить один AI-текст через два навыка Claude и показать результаты рядом.",
-   "about": "Подпись предлагает два бесплатных навыка Claude, чтобы AI-текст звучал менее шаблонно. Упомянут тест на одном вымышленном посте и сравнение «до/после» в ролике; название второго навыка в обрывке не видно."
+   "why": "Подпись обещает исправление узнаваемой проблемы двумя бесплатными навыками и сравнением до и после.",
+   "remake": "Проверить два приёма для AI-native текста на одном примере и показать результат до и после.",
+   "about": "Подпись предлагает два бесплатных навыка Claude, чтобы AI-текст звучал менее шаблонно. Упомянут тест на одном вымышленном посте и сравнение «до/после» в ролике; название второго навыка в обрывке не видно.",
+   "picked": true
   },
   {
    "id": "youtube:Gzwe5lgFwMw",
@@ -235,8 +235,8 @@
    "person": "duncanrogoff",
    "url": "https://www.youtube.com/watch?v=Gzwe5lgFwMw",
    "title": "What Anthropic's Engineers Do That You Don't",
-   "posted_at": "2026-12-06T21:43:42.121Z",
-   "popularity": 7000,
+   "posted_at": "2026-12-06T21:48:59.963Z",
+   "popularity": 7100,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -249,10 +249,10 @@
    },
    "media": "data/media/youtube-ee3cbae176b7.jpg",
    "first_seen": "2026-12-07T08:44:01.927Z",
-   "picked": true,
    "why": "Заголовок строится на сравнении практик инженеров Anthropic с практиками зрителя.",
-   "remake": "Сравнить документированные приёмы AI-разработчиков со своим рабочим процессом.",
-   "about": "Заголовок обещает рассказать, что делают инженеры Anthropic иначе, чем зритель. Конкретные практики не названы."
+   "remake": "Сравнить конкретный рабочий приём команды, создающей AI-продукт, с привычным способом работы автора.",
+   "about": "Заголовок обещает рассказать, что делают инженеры Anthropic иначе, чем зритель. Конкретные практики не названы.",
+   "picked": true
   },
   {
    "id": "tiktok:7715501649325772063",
@@ -334,7 +334,7 @@
    "url": "https://www.tiktok.com/@nate.b.jones/video/7716358967080914206",
    "title": "This is magical thinking and not how corporate change works. #ai #aihype #anthropic #futureofwork #ainews ",
    "posted_at": "2026-12-07T00:53:44.000Z",
-   "popularity": 11200,
+   "popularity": 11300,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": 510400
@@ -382,7 +382,7 @@
    "url": "https://www.tiktok.com/@nate.b.jones/video/7715278203966835981",
    "title": "What can you do? Understand your bank statements and keep printed copies, keep 24 to 72 hours of food and water, and keep your software and sites as up to date as possible.  #cybersecurity #encryption",
    "posted_at": "2026-12-04T02:59:50.000Z",
-   "popularity": 709400,
+   "popularity": 709500,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": 510400
@@ -645,7 +645,7 @@
    "person": "riley brown",
    "url": "https://www.youtube.com/watch?v=djB-2L5STiA",
    "title": "I Finally Figured Out ChatGPT Dots (It’s Scary Good)",
-   "posted_at": "2026-12-05T08:42:28.770Z",
+   "posted_at": "2026-12-05T08:47:47.407Z",
    "popularity": 116000,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -668,7 +668,7 @@
    "person": "riley brown",
    "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
    "title": "The New ChatGPT App Is WAY More Powerful Than You Think",
-   "posted_at": "2026-12-04T08:42:30.573Z",
+   "posted_at": "2026-12-04T08:47:49.115Z",
    "popularity": 183000,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -691,7 +691,7 @@
    "person": "riley brown",
    "url": "https://www.youtube.com/watch?v=bkPkPmwCaU0",
    "title": "How Smart People Use AI in 2027 (9 Insane Use Cases)",
-   "posted_at": "2026-12-03T08:42:32.250Z",
+   "posted_at": "2026-12-03T08:47:50.925Z",
    "popularity": 224000,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -714,7 +714,7 @@
    "person": "nate b jones",
    "url": "https://www.youtube.com/watch?v=lPizO6OsJv0",
    "title": "Leopold Aschenbrenner's 2027 Predictions Miss How Companies Actually Change.",
-   "posted_at": "2026-12-06T17:42:39.795Z",
+   "posted_at": "2026-12-06T17:47:58.237Z",
    "popularity": 25000,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -737,7 +737,7 @@
    "person": "nate b jones",
    "url": "https://www.youtube.com/watch?v=D5Ozt3W4CI0",
    "title": "If You're Scared AI Will End Humanity, Watch This",
-   "posted_at": "2026-12-05T08:42:41.514Z",
+   "posted_at": "2026-12-05T08:47:59.930Z",
    "popularity": 36000,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -760,7 +760,7 @@
    "person": "nate b jones",
    "url": "https://www.youtube.com/watch?v=hPLF5QdEwc4",
    "title": "The App Era Is Ending. Even Salesforce Says You Might Never Need To Log In Again.",
-   "posted_at": "2026-12-03T08:42:43.245Z",
+   "posted_at": "2026-12-03T08:48:01.762Z",
    "popularity": 20000,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -783,7 +783,7 @@
    "person": "nate b jones",
    "url": "https://www.youtube.com/watch?v=GHqxg1NWgZE",
    "title": "How To Survive The Next Year Of AI At Work. 10 Changes I'm Seeing Inside Companies.",
-   "posted_at": "2026-12-02T08:42:45.039Z",
+   "posted_at": "2026-12-02T08:48:03.430Z",
    "popularity": 172000,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -806,7 +806,7 @@
    "person": "nate b jones",
    "url": "https://www.youtube.com/watch?v=3RthLAVII2E",
    "title": "Stop Hitting Try Again on Weird AI Answers (Do This Instead)",
-   "posted_at": "2026-11-30T08:42:46.840Z",
+   "posted_at": "2026-11-30T08:48:05.244Z",
    "popularity": 24000,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -829,7 +829,7 @@
    "person": "indydevdan",
    "url": "https://www.youtube.com/watch?v=qZ2tkItN5Us",
    "title": "My 2027 PLAN to Become KING of AGENTIC Engineering",
-   "posted_at": "2026-12-01T08:42:52.622Z",
+   "posted_at": "2026-12-01T08:48:10.865Z",
    "popularity": 39000,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -852,7 +852,7 @@
    "person": "nicksaraev",
    "url": "https://www.youtube.com/watch?v=5C_l4yBFeq8",
    "title": "AI Video Editing 1 Hour Course (+ how to make money with it)",
-   "posted_at": "2026-12-06T08:42:58.503Z",
+   "posted_at": "2026-12-06T08:48:16.430Z",
    "popularity": 93000,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -875,7 +875,7 @@
    "person": "nicksaraev",
    "url": "https://www.youtube.com/watch?v=YGg5bBlA5bE",
    "title": "17 Github Repos That Feel Illegal to Know in 2027",
-   "posted_at": "2026-11-30T08:43:00.244Z",
+   "posted_at": "2026-11-30T08:48:18.336Z",
    "popularity": 115000,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -898,7 +898,7 @@
    "person": "nateherk",
    "url": "https://www.youtube.com/watch?v=hdFfDdPXRVk",
    "title": "39 Essential Claude Code Tricks in Just 17 Minutes",
-   "posted_at": "2026-12-05T08:43:07.599Z",
+   "posted_at": "2026-12-05T08:48:25.657Z",
    "popularity": 54000,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -921,7 +921,7 @@
    "person": "nateherk",
    "url": "https://www.youtube.com/watch?v=csuqL67z0iE",
    "title": "AI Just Changed the Rules of the Internet.",
-   "posted_at": "2026-12-04T08:43:09.355Z",
+   "posted_at": "2026-12-04T08:48:27.356Z",
    "popularity": 65000,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -944,7 +944,7 @@
    "person": "nateherk",
    "url": "https://www.youtube.com/watch?v=H2nWsau3ItE",
    "title": "Unfortunately, Never Hitting Your Claude Limit is Too Easy",
-   "posted_at": "2026-12-03T08:43:11.043Z",
+   "posted_at": "2026-12-03T08:48:29.065Z",
    "popularity": 108000,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -967,7 +967,7 @@
    "person": "nateherk",
    "url": "https://www.youtube.com/watch?v=2PfpYZjPAxM",
    "title": "Higgsfield Co-Founder: Anyone Can Make Money With AI Video",
-   "posted_at": "2026-12-02T08:43:12.894Z",
+   "posted_at": "2026-12-02T08:48:30.791Z",
    "popularity": 23000,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -990,7 +990,7 @@
    "person": "nateherk",
    "url": "https://www.youtube.com/watch?v=8FZPXup49MQ",
    "title": "Anthropic Just Delayed the Next Claude",
-   "posted_at": "2026-12-01T08:43:14.675Z",
+   "posted_at": "2026-12-01T08:48:32.482Z",
    "popularity": 43000,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -1013,7 +1013,7 @@
    "person": "nateherk",
    "url": "https://www.youtube.com/watch?v=T8IReVFl-lM",
    "title": "I Gave Claude 100 Real Freelance Jobs (It Earned $12,564)",
-   "posted_at": "2026-11-30T08:43:16.526Z",
+   "posted_at": "2026-11-30T08:48:34.346Z",
    "popularity": 41000,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -1036,7 +1036,7 @@
    "person": "matthew_berman",
    "url": "https://www.youtube.com/watch?v=nWHyXioJVzQ",
    "title": "AI News: One of the Wildest Weeks of the Year",
-   "posted_at": "2026-12-06T08:43:23.629Z",
+   "posted_at": "2026-12-06T08:48:41.714Z",
    "popularity": 106000,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -1059,7 +1059,7 @@
    "person": "matthew_berman",
    "url": "https://www.youtube.com/watch?v=yetJtXkN96M",
    "title": "We Need to Talk About the AI “Emergency”",
-   "posted_at": "2026-12-04T08:43:25.391Z",
+   "posted_at": "2026-12-04T08:48:43.410Z",
    "popularity": 166000,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -1105,7 +1105,7 @@
    "person": "matthew_berman",
    "url": "https://www.youtube.com/watch?v=ez4UG_tOltM",
    "title": "Anthropic emergency response council",
-   "posted_at": "2026-12-02T08:43:28.838Z",
+   "posted_at": "2026-12-02T08:48:46.831Z",
    "popularity": 53000,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -1128,7 +1128,7 @@
    "person": "gregisenberg",
    "url": "https://www.youtube.com/watch?v=fEq_UxAnMVg",
    "title": "Voice AI is getting too good",
-   "posted_at": "2026-12-04T08:43:34.578Z",
+   "posted_at": "2026-12-04T08:48:52.492Z",
    "popularity": 86000,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -1151,7 +1151,7 @@
    "person": "gregisenberg",
    "url": "https://www.youtube.com/watch?v=MVUWsJIktdA",
    "title": "Open Source + AI is Creating Millionaires",
-   "posted_at": "2026-12-01T08:43:36.493Z",
+   "posted_at": "2026-12-01T08:48:54.258Z",
    "popularity": 157000,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -1174,7 +1174,7 @@
    "person": "duncanrogoff",
    "url": "https://www.youtube.com/watch?v=7fQU-3e7zh0",
    "title": "The Most Valuable Claude Code Training You'll Ever Watch",
-   "posted_at": "2026-11-30T08:43:43.908Z",
+   "posted_at": "2026-11-30T08:49:01.707Z",
    "popularity": 138000,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -1197,7 +1197,7 @@
    "person": "chase-h-ai",
    "url": "https://www.youtube.com/watch?v=H5YzNSF2j0U",
    "title": "The Secret Workflow That Makes Claude a 3D Genius",
-   "posted_at": "2026-12-05T08:43:49.635Z",
+   "posted_at": "2026-12-05T08:49:07.389Z",
    "popularity": 104000,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -1220,7 +1220,7 @@
    "person": "chase-h-ai",
    "url": "https://www.youtube.com/watch?v=rS8NQr95Ddo",
    "title": "The NEW Claude OS Is Disgustingly Good (Here's How To Build It)",
-   "posted_at": "2026-12-04T08:43:51.517Z",
+   "posted_at": "2026-12-04T08:49:09.253Z",
    "popularity": 49000,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -1243,7 +1243,7 @@
    "person": "chase-h-ai",
    "url": "https://www.youtube.com/watch?v=-g_mz75HR7o",
    "title": "I Will Make You a Top 1% Claude User in 10 Minutes (2027 Guide)",
-   "posted_at": "2026-12-03T08:43:53.202Z",
+   "posted_at": "2026-12-03T08:49:11.002Z",
    "popularity": 50000,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -1266,7 +1266,7 @@
    "person": "chase-h-ai",
    "url": "https://www.youtube.com/watch?v=UVVnhrg3ErM",
    "title": "Amazon Just Stole The AI Open Source Crown",
-   "posted_at": "2026-12-02T08:43:54.990Z",
+   "posted_at": "2026-12-02T08:49:12.793Z",
    "popularity": 52000,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -1289,7 +1289,7 @@
    "person": "chase-h-ai",
    "url": "https://www.youtube.com/watch?v=uoRNXp77Vwc",
    "title": "Give Me 13 Minutes, I'll Make You Disgustingly Good at Motion Design",
-   "posted_at": "2026-12-01T08:43:56.831Z",
+   "posted_at": "2026-12-01T08:49:14.651Z",
    "popularity": 78000,
    "popularity_unit": "просмотры",
    "metrics": {
