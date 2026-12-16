@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-16T02:22:23.998Z",
+ "generated_at": "2026-12-16T17:17:03.070Z",
  "window_days": 7,
  "theme": "AI-native",
  "digest": [
   "tiktok:7719287758094667038",
   "youtube:ykamGE8Eghg",
-  "youtube:7DuqiSJj5kA",
+  "youtube:ezoixH2YtUQ",
   "tiktok:7719331202385153310",
   "tiktok:7717723516199505165",
   "youtube:7H-_TUMqiQA"
@@ -30,13 +30,13 @@
    "source": "tiktok/nate.b.jones",
    "ok": true,
    "scanned": 13,
-   "fresh": 7
+   "fresh": 8
   },
   {
    "source": "tiktok/rileynickerson.ai",
    "ok": true,
    "scanned": 10,
-   "fresh": 4
+   "fresh": 3
   },
   {
    "source": "youtube/RileyBrownAI",
@@ -90,10 +90,10 @@
    "source": "youtube/Chase-H-AI",
    "ok": true,
    "scanned": 30,
-   "fresh": 6
+   "fresh": 7
   }
  ],
- "summary": "За 7 дней в срезе повторяется тема управления компьютером через Skydive: пост в TikTok набрал 484 300 просмотров, видео на YouTube – около 1 500. Среди роликов YouTube больше всего просмотров у заголовков про положение Anthropic (около 440 000) и связку Nano Banana 3 с веб-дизайном в Claude (около 330 000). В TikTok вопрос об использовании «6.3» набрал 78 800 просмотров, а совет по настройке стиля текста в Claude – 169. По одним подписям нельзя установить, что именно повлияло на просмотры.",
+ "summary": "За 7 дней в подборке заметны два хода: громкие заголовки о возможностях AI и разбор опыта их применения. В TikTok подпись про управление компьютером через Skydive получила 562 400 просмотров, вопрос об использовании 6.3 – 88 300, совет по стилю текста – 172. На YouTube заголовок об Anthropic набрал около 457 000 просмотров, об AI-видео – около 337 000, а итог 14 дней со Skydive – около 29 000. По одним подписям нельзя установить, что именно повлияло на просмотры.",
  "signals": [
   {
    "id": "tiktok:7719287758094667038",
@@ -103,10 +103,10 @@
    "url": "https://www.tiktok.com/@rileybrown.ai/video/7719287758094667038",
    "title": "OpenAI’s new Skydive feature is basically like Jarvis for your computer. In real time, it can see your screen and use apps while you talk to it. You can watch it work and jump in whenever you want to ",
    "posted_at": "2026-12-14T22:18:57.000Z",
-   "popularity": 484300,
+   "popularity": 562400,
    "popularity_unit": "просмотры",
    "metrics": {
-    "followers": 643000
+    "followers": 643300
    },
    "format": {
     "kind": "видео",
@@ -117,10 +117,10 @@
    },
    "media": "data/media/tiktok-2747a1873cca.jpg",
    "first_seen": "2026-12-15T01:47:10.630Z",
-   "picked": true,
-   "why": "Сравнение с Джарвисом и конкретные действия на экране быстро объясняют заявленную возможность.",
-   "remake": "Описать один сценарий AI-native работы через действия ассистента, которые пользователь может наблюдать и прервать.",
-   "about": "Подпись представляет Skydive как функцию, которая видит экран, пользуется приложениями во время разговора и позволяет человеку наблюдать за работой и вмешаться."
+   "why": "Сравнение с Jarvis и конкретные действия на экране быстро объясняют заявленную возможность.",
+   "remake": "Описать один сценарий AI-native работы через знакомую аналогию и три наблюдаемых действия.",
+   "about": "Подпись представляет Skydive как функцию, которая видит экран, пользуется приложениями во время разговора и позволяет человеку наблюдать за работой и вмешаться.",
+   "picked": true
   },
   {
    "id": "youtube:ykamGE8Eghg",
@@ -129,8 +129,8 @@
    "person": "matthew_berman",
    "url": "https://www.youtube.com/watch?v=ykamGE8Eghg",
    "title": "Anthropic Is WAY Further Ahead Than We Thought",
-   "posted_at": "2026-12-14T02:21:38.274Z",
-   "popularity": 440000,
+   "posted_at": "2026-12-14T17:16:13.208Z",
+   "popularity": 457000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -143,20 +143,20 @@
    },
    "media": "data/media/youtube-ad1816374d57.jpg",
    "first_seen": "2026-12-13T21:40:09.600Z",
-   "why": "Заголовок строится на неожиданном утверждении о положении Anthropic.",
-   "remake": "Вынести в заголовок конкретное неожиданное наблюдение об AI-native инструментах и раскрыть его в видео.",
+   "why": "Заголовок строится на разрыве между ожиданием и заявленным прогрессом Anthropic.",
+   "remake": "Сформулировать, какое представление об AI-native работе изменилось, и показать основания для вывода.",
    "about": "Заголовок утверждает, что Anthropic продвинулась дальше, чем ожидалось. В чём именно, подпись не уточняет.",
    "picked": true
   },
   {
-   "id": "youtube:7DuqiSJj5kA",
+   "id": "youtube:ezoixH2YtUQ",
    "platform": "youtube",
-   "source": "@nateherk",
-   "person": "nateherk",
-   "url": "https://www.youtube.com/watch?v=7DuqiSJj5kA",
-   "title": "Nano Banana 3 Just Changed Claude Web Design Forever",
-   "posted_at": "2026-12-09T02:21:25.753Z",
-   "popularity": 330000,
+   "source": "@Chase-H-AI",
+   "person": "chase-h-ai",
+   "url": "https://www.youtube.com/watch?v=ezoixH2YtUQ",
+   "title": "GPT 6.3 Astra + C++ = Disgustingly Good AI Videos",
+   "posted_at": "2026-12-14T17:16:51.148Z",
+   "popularity": 337000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -167,11 +167,11 @@
     "width": 1280,
     "height": 720
    },
-   "media": "data/media/youtube-a4123a45be1d.jpg",
-   "first_seen": "2026-12-09T21:06:28.358Z",
-   "why": "Заголовок связывает обновление инструмента с конкретной задачей – веб-дизайном в Claude.",
-   "remake": "Показать, как одно обновление меняет определённый шаг в AI-native процессе создания сайта.",
-   "about": "По заголовку, пост посвящён влиянию Nano Banana 3 на веб-дизайн с Claude. Какие именно изменения показаны, подпись не сообщает.",
+   "media": "data/media/youtube-32e4070cf0a8.jpg",
+   "first_seen": "2026-12-15T01:47:10.630Z",
+   "why": "Заголовок соединяет конкретные инструменты с обещанием результата в AI-видео.",
+   "remake": "Назвать связку инструментов и показать, какую задачу автора она решает.",
+   "about": "Заголовок посвящён созданию AI-видео с GPT 6.3 Astra и C++. Подробностей процесса или результата в подписи нет.",
    "picked": true
   },
   {
@@ -182,10 +182,10 @@
    "url": "https://www.tiktok.com/@nate.b.jones/video/7719331202385153310",
    "title": "How are you using 6.3? Tell me in the comments. #chatgpt #ai #openai #multimodal #ainews ",
    "posted_at": "2026-12-15T01:07:32.000Z",
-   "popularity": 78800,
+   "popularity": 88300,
    "popularity_unit": "просмотры",
    "metrics": {
-    "followers": 511900
+    "followers": 512100
    },
    "format": {
     "kind": "видео",
@@ -196,10 +196,10 @@
    },
    "media": "data/media/tiktok-375367eb1589.jpg",
    "first_seen": "2026-12-15T01:47:10.630Z",
-   "picked": true,
-   "why": "Прямой вопрос об использовании «6.3» приглашает зрителей делиться своими сценариями.",
-   "remake": "Спросить аудиторию, где она уже применяет конкретную AI-native возможность, и собрать примеры в комментариях.",
-   "about": "Автор спрашивает, как зрители используют «6.3», и просит ответить в комментариях. Из подписи неясно, что именно означает «6.3»."
+   "why": "Прямой вопрос о применении 6.3 приглашает зрителей поделиться своими сценариями.",
+   "remake": "Спросить аудиторию, какую повторяющуюся задачу они уже поручили AI.",
+   "about": "Автор спрашивает, как зрители используют «6.3», и просит ответить в комментариях. Из подписи неясно, что именно означает «6.3».",
+   "picked": true
   },
   {
    "id": "tiktok:7717723516199505165",
@@ -209,7 +209,7 @@
    "url": "https://www.tiktok.com/@rileynickerson.ai/video/7717723516199505165",
    "title": "Part 2: your AI writing still doesn't sound like you. Give Claude 3 of your posts first 📌 save this Our test, Dec 7: the same made-up AI-style post from part 1. Humanizer cleaned it. Then Claude got ",
    "posted_at": "2026-12-10T17:08:53.000Z",
-   "popularity": 169,
+   "popularity": 172,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": 101
@@ -223,10 +223,10 @@
    },
    "media": "data/media/tiktok-0022e78738f8.jpg",
    "first_seen": "2026-12-10T22:46:29.460Z",
-   "picked": true,
-   "why": "Подпись серии предлагает конкретный приём: дать Claude три своих поста для настройки стиля.",
-   "remake": "Проверить приём на трёх собственных текстах и показать получившийся вариант AI-native черновика.",
-   "about": "Во второй части серии автор советует дать Claude три своих поста, чтобы AI-текст был ближе к собственному стилю. Подпись упоминает тест с вымышленным постом и Humanizer, но обрывается до результата работы Claude."
+   "why": "Подпись предлагает конкретный приём для узнаваемого стиля текста, хотя просмотров в срезе мало.",
+   "remake": "Показать, как три собственных поста помогают задать AI образец авторского стиля.",
+   "about": "Во второй части серии автор советует дать Claude три своих поста, чтобы AI-текст был ближе к собственному стилю. Подпись упоминает тест с вымышленным постом и Humanizer, но обрывается до результата работы Claude.",
+   "picked": true
   },
   {
    "id": "youtube:7H-_TUMqiQA",
@@ -234,9 +234,9 @@
    "source": "@GregIsenberg",
    "person": "gregisenberg",
    "url": "https://www.youtube.com/watch?v=7H-_TUMqiQA",
-   "title": "ChatGPT's Skydive Just Changed How I'll Use My Computer",
-   "posted_at": "2026-12-16T01:21:49.258Z",
-   "popularity": 1500,
+   "title": "14 Days of Skydive in 18 Minutes (VERDICT)",
+   "posted_at": "2026-12-16T01:16:24.661Z",
+   "popularity": 29000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -249,10 +249,10 @@
    },
    "media": "data/media/youtube-2068cbbeb431.jpg",
    "first_seen": "2026-12-16T02:22:23.998Z",
-   "picked": true,
-   "why": "Заголовок подаёт Skydive через личное изменение способа работы за компьютером.",
-   "remake": "Показать на одной своей задаче, как новая возможность меняет последовательность действий автора.",
-   "about": "Заголовок сообщает, что Skydive изменил представление автора о том, как он будет пользоваться компьютером. Подробностей в подписи нет."
+   "why": "Формула «14 дней в 18 минутах» обещает сжатый итог длительной пробы.",
+   "remake": "Сжать двухнедельный опыт AI-native процесса до короткого разбора с конкретным выводом.",
+   "about": "Заголовок сообщает, что Skydive изменил представление автора о том, как он будет пользоваться компьютером. Подробностей в подписи нет.",
+   "picked": true
   },
   {
    "id": "tiktok:7719402445306121503",
@@ -262,10 +262,10 @@
    "url": "https://www.tiktok.com/@rileybrown.ai/video/7719402445306121503",
    "title": "This is the greatest setup for controlling my computer from my phone.  I use Screens 5 to see my Mac and Tailscale to securely connect both devices from anywhere.  I built a native iOS app called Mac ",
    "posted_at": "2026-12-15T05:43:59.000Z",
-   "popularity": 48300,
+   "popularity": 55100,
    "popularity_unit": "просмотры",
    "metrics": {
-    "followers": 643000
+    "followers": 643300
    },
    "format": {
     "kind": "видео",
@@ -286,10 +286,10 @@
    "url": "https://www.tiktok.com/@rileybrown.ai/video/7719291787189193998",
    "title": "I gave my AI agent a job, and now I can text it to check on a build. Here’s the framework I use to tell my doc what it owns when to act and what done looks like. I call it ROCKETS.  Get ChatGPT at the",
    "posted_at": "2026-12-14T22:34:35.000Z",
-   "popularity": 559,
+   "popularity": 640,
    "popularity_unit": "просмотры",
    "metrics": {
-    "followers": 643000
+    "followers": 643300
    },
    "format": {
     "kind": "видео",
@@ -310,10 +310,10 @@
    "url": "https://www.tiktok.com/@rileybrown.ai/video/7718792052883901727",
    "title": "I Tested GPT 6.3 Astra on its visual Understanding, then asked it to explain how it did everything.  This was the result",
    "posted_at": "2026-12-13T14:15:21.000Z",
-   "popularity": 188800,
+   "popularity": 207000,
    "popularity_unit": "просмотры",
    "metrics": {
-    "followers": 643000
+    "followers": 643300
    },
    "format": {
     "kind": "видео",
@@ -337,10 +337,10 @@
    "url": "https://www.tiktok.com/@rileybrown.ai/video/7718459956432768270",
    "title": "OpenAI just released their new model, GPT-6.3 Astra.",
    "posted_at": "2026-12-12T16:46:39.000Z",
-   "popularity": 16300,
+   "popularity": 16700,
    "popularity_unit": "просмотры",
    "metrics": {
-    "followers": 643000
+    "followers": 643300
    },
    "format": {
     "kind": "видео",
@@ -357,6 +357,30 @@
    "picked": true
   },
   {
+   "id": "tiktok:7719928649075494174",
+   "platform": "tiktok",
+   "source": "@nate.b.jones",
+   "person": "nate b jones",
+   "url": "https://www.tiktok.com/@nate.b.jones/video/7719928649075494174",
+   "title": "Replying to @timenight113 #astra #openai #chatgpt #aihallucinations ",
+   "posted_at": "2026-12-16T15:45:56.000Z",
+   "popularity": 3187,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 512100
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-2555c72a732a.jpg",
+   "first_seen": "2026-12-16T17:17:03.070Z",
+   "picked": false
+  },
+  {
    "id": "tiktok:7719700021511294221",
    "platform": "tiktok",
    "source": "@nate.b.jones",
@@ -364,10 +388,10 @@
    "url": "https://www.tiktok.com/@nate.b.jones/video/7719700021511294221",
    "title": "Be ready for skeletons in the closet. #ai #familytree #genealogy #codex #openai ",
    "posted_at": "2026-12-16T00:58:44.000Z",
-   "popularity": 12100,
+   "popularity": 81400,
    "popularity_unit": "просмотры",
    "metrics": {
-    "followers": 511900
+    "followers": 512100
    },
    "format": {
     "kind": "видео",
@@ -388,10 +412,10 @@
    "url": "https://www.tiktok.com/@nate.b.jones/video/7718960346505039118",
    "title": "Is this what you're seeing? Tell me in the comments. #ai #futureofwork #aiadoption #ainews #work",
    "posted_at": "2026-12-14T01:08:25.000Z",
-   "popularity": 31800,
+   "popularity": 33300,
    "popularity_unit": "просмотры",
    "metrics": {
-    "followers": 511900
+    "followers": 512100
    },
    "format": {
     "kind": "видео",
@@ -412,10 +436,10 @@
    "url": "https://www.tiktok.com/@nate.b.jones/video/7718586951565118734",
    "title": "How would you measure it? Tell me below. #ai #aisafety #openai #anthropic #ainews ",
    "posted_at": "2026-12-13T00:59:28.000Z",
-   "popularity": 6368,
+   "popularity": 6691,
    "popularity_unit": "просмотры",
    "metrics": {
-    "followers": 511900
+    "followers": 512100
    },
    "format": {
     "kind": "видео",
@@ -436,10 +460,10 @@
    "url": "https://www.tiktok.com/@nate.b.jones/video/7718217146353995039",
    "title": "Send this to someone who's worried about the encryption news. #cybersecurity #quantum #encryption #ai #postquantum ",
    "posted_at": "2026-12-12T01:04:26.000Z",
-   "popularity": 73500,
+   "popularity": 74700,
    "popularity_unit": "просмотры",
    "metrics": {
-    "followers": 511900
+    "followers": 512100
    },
    "format": {
     "kind": "видео",
@@ -463,10 +487,10 @@
    "url": "https://www.tiktok.com/@nate.b.jones/video/7717848559776845087",
    "title": "AI's vertical line is math, because math is verifiable. #ai #aihype #aisafety #ainews #math ",
    "posted_at": "2026-12-11T01:14:07.000Z",
-   "popularity": 19200,
+   "popularity": 19700,
    "popularity_unit": "просмотры",
    "metrics": {
-    "followers": 511900
+    "followers": 512100
    },
    "format": {
     "kind": "видео",
@@ -487,10 +511,10 @@
    "url": "https://www.tiktok.com/@nate.b.jones/video/7717476786786880798",
    "title": "Black October stretched into December, and it's getting very Tom Clancy. #cybersecurity #ai #apple #chase #ainews",
    "posted_at": "2026-12-10T01:11:27.000Z",
-   "popularity": 52400,
+   "popularity": 52600,
    "popularity_unit": "просмотры",
    "metrics": {
-    "followers": 511900
+    "followers": 512100
    },
    "format": {
     "kind": "видео",
@@ -511,7 +535,7 @@
    "url": "https://www.tiktok.com/@rileynickerson.ai/video/7718835347475483917",
    "title": "Your logo just sits there. Claude Code animates it, and the render is free 📌 save this Our test (Dec 11): one made-up logo (Fernwick Plant Co., not a real company), one prompt, three looks: draw-on, ",
    "posted_at": "2026-12-13T17:03:22.000Z",
-   "popularity": 139,
+   "popularity": 140,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": 101
@@ -535,7 +559,7 @@
    "url": "https://www.tiktok.com/@rileynickerson.ai/video/7718094670584139039",
    "title": "4 GitHub repos blew up. I checked all four. Only 2 are worth it 📌 save this 👉 Every Friday I test the newest top repos so you know which ones to use or sell. Comment TOOLS for the ones that actually",
    "posted_at": "2026-12-11T17:09:09.000Z",
-   "popularity": 37,
+   "popularity": 41,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": 101
@@ -552,38 +576,14 @@
    "picked": false
   },
   {
-   "id": "tiktok:7717351168661277966",
-   "platform": "tiktok",
-   "source": "@rileynickerson.ai",
-   "person": "rileynickerson.ai",
-   "url": "https://www.tiktok.com/@rileynickerson.ai/video/7717351168661277966",
-   "title": "Scared your next video will flop? Higgsfield's viral score in Claude didn't warn me 📌 save this Our test (Nov 29): Higgsfield's Virality Predictor, run from Claude through Higgsfield's connector, sco",
-   "posted_at": "2026-12-09T17:03:59.000Z",
-   "popularity": 100,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 101
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-0f3273a3ac10.jpg",
-   "first_seen": "2026-12-09T21:06:28.358Z",
-   "picked": false
-  },
-  {
    "id": "youtube:-V4VI0UIfO0",
    "platform": "youtube",
    "source": "@RileyBrownAI",
    "person": "riley brown",
    "url": "https://www.youtube.com/watch?v=-V4VI0UIfO0",
    "title": "I Spent 100 Hours Using GPT-6.3 Astra (This is AGI)",
-   "posted_at": "2026-12-13T02:20:33.004Z",
-   "popularity": 366000,
+   "posted_at": "2026-12-12T17:15:03.793Z",
+   "popularity": 374000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -605,8 +605,8 @@
    "person": "riley brown",
    "url": "https://www.youtube.com/watch?v=-5qp6Z8sEGM",
    "title": "Stop Switching Between Claude, ChatGPT & Gemini (Use This Instead)",
-   "posted_at": "2026-12-11T02:20:34.739Z",
-   "popularity": 85000,
+   "posted_at": "2026-12-11T17:15:06.802Z",
+   "popularity": 89000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -628,8 +628,8 @@
    "person": "riley brown",
    "url": "https://www.youtube.com/watch?v=VwKJVavqmqA",
    "title": "Why Everyone Is Switching to Gemini Neon | Google's Logan Kilpatrick",
-   "posted_at": "2026-12-10T02:20:36.585Z",
-   "popularity": 82000,
+   "posted_at": "2026-12-10T17:15:08.854Z",
+   "popularity": 84000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -651,7 +651,7 @@
    "person": "riley brown",
    "url": "https://www.youtube.com/watch?v=Gx6o1LyyjQo",
    "title": "I Tested Every AI Video, Image & Audio Model (2027 Rankings)",
-   "posted_at": "2026-12-09T02:20:38.379Z",
+   "posted_at": "2026-12-09T17:15:10.702Z",
    "popularity": 15000,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -668,14 +668,37 @@
    "picked": false
   },
   {
+   "id": "youtube:YJRg0mnzS8k",
+   "platform": "youtube",
+   "source": "@NateBJones",
+   "person": "nate b jones",
+   "url": "https://www.youtube.com/watch?v=YJRg0mnzS8k",
+   "title": "AI Keeps Getting Better At Hacking. Amazon May Have Found A Fix.",
+   "posted_at": "2026-12-16T15:15:18.773Z",
+   "popularity": 3600,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-2106a057c3f1.jpg",
+   "first_seen": "2026-12-16T17:17:03.070Z",
+   "picked": false
+  },
+  {
    "id": "youtube:oFqTwZolwws",
    "platform": "youtube",
    "source": "@NateBJones",
    "person": "nate b jones",
    "url": "https://www.youtube.com/watch?v=oFqTwZolwws",
    "title": "Why The AI Your Company Gave You Feels So Bad.",
-   "posted_at": "2026-12-15T15:20:45.849Z",
-   "popularity": 20000,
+   "posted_at": "2026-12-15T17:15:20.503Z",
+   "popularity": 28000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -697,8 +720,8 @@
    "person": "nate b jones",
    "url": "https://www.youtube.com/watch?v=AXOGHQcxBY0",
    "title": "Lean Is The Discovery Of The Year (And It’s Not Just Because Of Security)",
-   "posted_at": "2026-12-14T02:20:47.707Z",
-   "popularity": 56000,
+   "posted_at": "2026-12-13T17:15:22.381Z",
+   "popularity": 59000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -720,7 +743,7 @@
    "person": "nate b jones",
    "url": "https://www.youtube.com/watch?v=E-4eMhOksto",
    "title": "Your Boss Wants An AI Swarm Because Anthropic Used 16 Agents To Build A Compiler. Now What?",
-   "posted_at": "2026-12-11T02:20:49.390Z",
+   "posted_at": "2026-12-10T17:15:24.199Z",
    "popularity": 30000,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -737,37 +760,14 @@
    "picked": false
   },
   {
-   "id": "youtube:CbH_hTv5xfc",
-   "platform": "youtube",
-   "source": "@NateBJones",
-   "person": "nate b jones",
-   "url": "https://www.youtube.com/watch?v=CbH_hTv5xfc",
-   "title": "7 AI Predictions For 2027 (And Why You Can Stop Chasing Every Release)",
-   "posted_at": "2026-12-09T02:20:51.086Z",
-   "popularity": 244000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-737dfc166ffa.jpg",
-   "first_seen": "2026-12-08T18:29:54.617Z",
-   "picked": false
-  },
-  {
    "id": "youtube:rOdwPZjrRAQ",
    "platform": "youtube",
    "source": "@IndyDevDan",
    "person": "indydevdan",
    "url": "https://www.youtube.com/watch?v=rOdwPZjrRAQ",
    "title": "Engineers... Don't Get EXPLOITED: My Post Quantum Cryptography Guide",
-   "posted_at": "2026-12-15T02:20:56.756Z",
-   "popularity": 17000,
+   "posted_at": "2026-12-14T17:15:31.805Z",
+   "popularity": 18000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -788,9 +788,9 @@
    "source": "@NickSaraev",
    "person": "nicksaraev",
    "url": "https://www.youtube.com/watch?v=C0xtVzL2gpw",
-   "title": "you need to check this out (3d world building with astra)",
-   "posted_at": "2026-12-13T02:21:04.298Z",
-   "popularity": 75000,
+   "title": "GPT-6.3 Astra Should Have Been Called GPT-7",
+   "posted_at": "2026-12-12T17:15:37.720Z",
+   "popularity": 76000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -812,8 +812,8 @@
    "person": "nicksaraev",
    "url": "https://www.youtube.com/watch?v=DmQOx8Hm9FA",
    "title": "GPT‑6.3 Astra Might be The Most Powerful Model Ever Released",
-   "posted_at": "2026-12-12T02:21:06.165Z",
-   "popularity": 225000,
+   "posted_at": "2026-12-12T17:15:39.501Z",
+   "popularity": 227000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -838,7 +838,7 @@
    "person": "nicksaraev",
    "url": "https://www.youtube.com/watch?v=8ng0vpfJ1YU",
    "title": "9 Cool Nano Banana 3 Demos You MUST Try (no pressure tho)",
-   "posted_at": "2026-12-12T02:21:07.907Z",
+   "posted_at": "2026-12-12T17:15:41.384Z",
    "popularity": 40000,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -861,8 +861,8 @@
    "person": "nicksaraev",
    "url": "https://www.youtube.com/watch?v=-CpzxgwgSQg",
    "title": "The World's Shortest Course on Surviving the AI Economy",
-   "posted_at": "2026-12-10T02:21:09.720Z",
-   "popularity": 107000,
+   "posted_at": "2026-12-10T17:15:43.157Z",
+   "popularity": 111000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -878,14 +878,37 @@
    "picked": false
   },
   {
+   "id": "youtube:COi3px3Y33g",
+   "platform": "youtube",
+   "source": "@nateherk",
+   "person": "nateherk",
+   "url": "https://www.youtube.com/watch?v=COi3px3Y33g",
+   "title": "I Told Claude to “Make No Mistakes” 100 Times (It Started Hiding Them)",
+   "posted_at": "2026-12-16T14:15:48.987Z",
+   "popularity": 4300,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-8ce3212812a1.jpg",
+   "first_seen": "2026-12-16T17:17:03.070Z",
+   "picked": false
+  },
+  {
    "id": "youtube:eDxivJuAP6k",
    "platform": "youtube",
    "source": "@nateherk",
    "person": "nateherk",
    "url": "https://www.youtube.com/watch?v=eDxivJuAP6k",
    "title": "I Tested ChatGPT's Skydive. What You Need to Know.",
-   "posted_at": "2026-12-15T16:21:15.237Z",
-   "popularity": 135000,
+   "posted_at": "2026-12-15T17:15:50.721Z",
+   "popularity": 212000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -907,8 +930,8 @@
    "person": "nateherk",
    "url": "https://www.youtube.com/watch?v=A7vPE_5yWxE",
    "title": "The AI Business I'd Start in 2027 With $0",
-   "posted_at": "2026-12-15T02:21:17.146Z",
-   "popularity": 124000,
+   "posted_at": "2026-12-14T17:15:52.563Z",
+   "popularity": 148000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -930,8 +953,8 @@
    "person": "nateherk",
    "url": "https://www.youtube.com/watch?v=8ccw0DznyRQ",
    "title": "15 Mind Blowing Ways to Use Claude in 2027",
-   "posted_at": "2026-12-14T02:21:19.044Z",
-   "popularity": 242000,
+   "posted_at": "2026-12-13T17:15:54.508Z",
+   "popularity": 265000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -953,8 +976,8 @@
    "person": "nateherk",
    "url": "https://www.youtube.com/watch?v=c8Y0PckYY-s",
    "title": "I Tested GPT-6.3 Astra. What You Need to Know.",
-   "posted_at": "2026-12-12T02:21:20.703Z",
-   "popularity": 185000,
+   "posted_at": "2026-12-12T17:15:56.291Z",
+   "popularity": 188000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -976,8 +999,8 @@
    "person": "nateherk",
    "url": "https://www.youtube.com/watch?v=tDE2FVehUw4",
    "title": "Master 97% of Claude Duet in Under 23 Minutes",
-   "posted_at": "2026-12-12T02:21:22.393Z",
-   "popularity": 244000,
+   "posted_at": "2026-12-11T17:15:58.206Z",
+   "popularity": 253000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -999,8 +1022,8 @@
    "person": "nateherk",
    "url": "https://www.youtube.com/watch?v=QvQciQvf9Zo",
    "title": "Claude Just Released the New Rules of How to Prompt it",
-   "posted_at": "2026-12-10T02:21:24.108Z",
-   "popularity": 207000,
+   "posted_at": "2026-12-09T17:15:59.934Z",
+   "popularity": 209000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -1016,14 +1039,14 @@
    "picked": false
   },
   {
-   "id": "youtube:BNBex2O6hG4",
+   "id": "youtube:7DuqiSJj5kA",
    "platform": "youtube",
    "source": "@nateherk",
    "person": "nateherk",
-   "url": "https://www.youtube.com/watch?v=BNBex2O6hG4",
-   "title": "The 10 AI Skills That Will Create Millionaires in 2027",
-   "posted_at": "2026-12-09T02:21:27.482Z",
-   "popularity": 118000,
+   "url": "https://www.youtube.com/watch?v=7DuqiSJj5kA",
+   "title": "Nano Banana 3 Just Changed Claude Web Design Forever",
+   "posted_at": "2026-12-09T17:16:01.701Z",
+   "popularity": 335000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -1034,9 +1057,12 @@
     "width": 1280,
     "height": 720
    },
-   "media": "data/media/youtube-2fc4589ad093.jpg",
-   "first_seen": "2026-12-08T18:29:54.617Z",
-   "picked": false
+   "media": "data/media/youtube-a4123a45be1d.jpg",
+   "first_seen": "2026-12-09T21:06:28.358Z",
+   "why": "Заголовок связывает обновление инструмента с конкретной задачей – веб-дизайном в Claude.",
+   "remake": "Показать, как одно обновление меняет определённый шаг в AI-native процессе создания сайта.",
+   "about": "По заголовку, пост посвящён влиянию Nano Banana 3 на веб-дизайн с Claude. Какие именно изменения показаны, подпись не сообщает.",
+   "picked": true
   },
   {
    "id": "youtube:RsK_2eLVZH8",
@@ -1044,9 +1070,9 @@
    "source": "@matthew_berman",
    "person": "matthew_berman",
    "url": "https://www.youtube.com/watch?v=RsK_2eLVZH8",
-   "title": "DeepSeek Just Updated V4.1 Flash. Here’s What Changed.",
-   "posted_at": "2026-12-15T17:31:23.000Z",
-   "popularity": 0,
+   "title": "Open Source AI Just Got Scary Good",
+   "posted_at": "2026-12-16T16:16:09.414Z",
+   "popularity": 9300,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -1068,8 +1094,8 @@
    "person": "matthew_berman",
    "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo",
    "title": "What xQc Gets Right About AI",
-   "posted_at": "2026-12-15T07:21:36.574Z",
-   "popularity": 223000,
+   "posted_at": "2026-12-15T17:16:11.342Z",
+   "popularity": 311000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -1091,8 +1117,8 @@
    "person": "matthew_berman",
    "url": "https://www.youtube.com/watch?v=TcFllBLc8F0",
    "title": "GPT-6.3 Astra Changed My Mind About OpenAI",
-   "posted_at": "2026-12-12T02:21:40.084Z",
-   "popularity": 267000,
+   "posted_at": "2026-12-12T17:16:14.948Z",
+   "popularity": 272000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -1117,7 +1143,7 @@
    "person": "matthew_berman",
    "url": "https://www.youtube.com/watch?v=wxKtyHbCT1w",
    "title": "Anthropic NUKED their Agent Instructions (You need to too)",
-   "posted_at": "2026-12-11T02:21:41.771Z",
+   "posted_at": "2026-12-10T17:16:16.666Z",
    "popularity": 224000,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -1143,7 +1169,7 @@
    "person": "matthew_berman",
    "url": "https://www.youtube.com/watch?v=FKAAgghZliI",
    "title": "So AI just BROKE Video Editing... Let's talk about it.",
-   "posted_at": "2026-12-10T02:21:43.470Z",
+   "posted_at": "2026-12-09T17:16:18.484Z",
    "popularity": 92000,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -1166,8 +1192,8 @@
    "person": "gregisenberg",
    "url": "https://www.youtube.com/watch?v=-TKvXpmISKE",
    "title": "Start 1 Person AI Agency in 2027 ($100k/mo+)",
-   "posted_at": "2026-12-15T02:21:50.953Z",
-   "popularity": 74000,
+   "posted_at": "2026-12-15T17:16:26.461Z",
+   "popularity": 83000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -1189,8 +1215,8 @@
    "person": "gregisenberg",
    "url": "https://www.youtube.com/watch?v=Y5j_E1g_5r8",
    "title": "GPT-6.3 Astra is Unbelievable",
-   "posted_at": "2026-12-13T02:21:52.767Z",
-   "popularity": 107000,
+   "posted_at": "2026-12-12T17:16:28.266Z",
+   "popularity": 110000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -1215,8 +1241,8 @@
    "person": "gregisenberg",
    "url": "https://www.youtube.com/watch?v=oYPrhYiPaMY",
    "title": "Build a 1-Person Business with AI Agents",
-   "posted_at": "2026-12-10T02:21:54.515Z",
-   "popularity": 180000,
+   "posted_at": "2026-12-10T17:16:30.082Z",
+   "popularity": 186000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -1241,8 +1267,8 @@
    "person": "duncanrogoff",
    "url": "https://www.youtube.com/watch?v=qdVZLppBw9w",
    "title": "GPT-6.3 Astra vs Claude Fable 5.2 (INSANE Use Cases)",
-   "posted_at": "2026-12-15T02:22:01.996Z",
-   "popularity": 8400,
+   "posted_at": "2026-12-15T17:16:35.897Z",
+   "popularity": 10000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -1264,8 +1290,8 @@
    "person": "duncanrogoff",
    "url": "https://www.youtube.com/watch?v=57aaWByeTcs",
    "title": "How to Use Nano Banana 3 Better Than 99% of People (Claude Code)",
-   "posted_at": "2026-12-12T02:22:03.742Z",
-   "popularity": 28000,
+   "posted_at": "2026-12-12T17:16:37.732Z",
+   "popularity": 29000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -1281,14 +1307,37 @@
    "picked": false
   },
   {
+   "id": "youtube:40fRFV6Yu4A",
+   "platform": "youtube",
+   "source": "@Chase-H-AI",
+   "person": "chase-h-ai",
+   "url": "https://www.youtube.com/watch?v=40fRFV6Yu4A",
+   "title": "This Skill Combines Claude, Codex & Gemini to Fix AI’s #1 Flaw",
+   "posted_at": "2026-12-16T17:11:43.470Z",
+   "popularity": 40,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-ffff0f0fbe53.jpg",
+   "first_seen": "2026-12-16T17:17:03.070Z",
+   "picked": false
+  },
+  {
    "id": "youtube:rhnN-UX8SOc",
    "platform": "youtube",
    "source": "@Chase-H-AI",
    "person": "chase-h-ai",
    "url": "https://www.youtube.com/watch?v=rhnN-UX8SOc",
    "title": "Claude Just Gave Everyone Their Own Jarvis (Master It In 7 Minutes)",
-   "posted_at": "2026-12-16T01:32:09.291Z",
-   "popularity": 1500,
+   "posted_at": "2026-12-16T02:16:45.970Z",
+   "popularity": 137000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -1310,8 +1359,8 @@
    "person": "chase-h-ai",
    "url": "https://www.youtube.com/watch?v=1I2_bRY01Cw",
    "title": "I'm Begging You, Watch This Before You Switch AI Models",
-   "posted_at": "2026-12-15T02:22:11.018Z",
-   "popularity": 53000,
+   "posted_at": "2026-12-15T17:16:48.589Z",
+   "popularity": 69000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -1327,40 +1376,14 @@
    "picked": false
   },
   {
-   "id": "youtube:ezoixH2YtUQ",
-   "platform": "youtube",
-   "source": "@Chase-H-AI",
-   "person": "chase-h-ai",
-   "url": "https://www.youtube.com/watch?v=ezoixH2YtUQ",
-   "title": "GPT 6.3 Astra + C++ = Disgustingly Good AI Videos",
-   "posted_at": "2026-12-14T02:22:12.993Z",
-   "popularity": 313000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-32e4070cf0a8.jpg",
-   "first_seen": "2026-12-15T01:47:10.630Z",
-   "why": "Заголовок соединяет конкретные технологии с обещанием впечатляющего результата – AI-видео.",
-   "remake": "Собрать AI-native рабочий процесс из двух инструментов и показать полученный результат.",
-   "about": "Заголовок посвящён созданию AI-видео с GPT 6.3 Astra и C++. Подробностей процесса или результата в подписи нет.",
-   "picked": true
-  },
-  {
    "id": "youtube:k55Ol4E_hFY",
    "platform": "youtube",
    "source": "@Chase-H-AI",
    "person": "chase-h-ai",
    "url": "https://www.youtube.com/watch?v=k55Ol4E_hFY",
    "title": "Everything You Need To Know About GPT 6.3 Astra in 7 Minutes",
-   "posted_at": "2026-12-12T02:22:14.964Z",
-   "popularity": 73000,
+   "posted_at": "2026-12-12T17:16:53.719Z",
+   "popularity": 75000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -1382,7 +1405,7 @@
    "person": "chase-h-ai",
    "url": "https://www.youtube.com/watch?v=dr85dWcd5z4",
    "title": "Anthropic Just Gave Us The New Rules Of Claude in 2027",
-   "posted_at": "2026-12-11T02:22:16.798Z",
+   "posted_at": "2026-12-11T17:16:55.778Z",
    "popularity": 31000,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -1405,8 +1428,8 @@
    "person": "chase-h-ai",
    "url": "https://www.youtube.com/watch?v=a23gfI0mVqw",
    "title": "Forget Blender. ThreeJS + Claude Is The NEW AI Video Meta",
-   "posted_at": "2026-12-10T02:22:18.745Z",
-   "popularity": 175000,
+   "posted_at": "2026-12-10T17:16:57.745Z",
+   "popularity": 180000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
