@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T14:59:36.055Z",
+ "generated_at": "2027-01-02T13:45:59.978Z",
  "window_days": 7,
  "theme": "AI-native",
  "digest": [
@@ -7,30 +7,28 @@
   "tiktok:7723780767632952607",
   "youtube:X0w_iz7OM_o",
   "youtube:Y3W1Es5xiMo",
-  "tiktok:7725146393228250399",
-  "youtube:oZAbub_XjZQ"
+  "youtube:v_z59b8WRao"
  ],
  "formats": {
   "shapes": [
    {
     "name": "вертикальный 9:16",
-    "count": 2
+    "count": 1
    }
   ],
-  "of": 6
+  "of": 5
  },
  "source_report": [
   {
    "source": "tiktok/rileybrown.ai",
-   "ok": true,
-   "scanned": 13,
-   "fresh": 1
+   "ok": false,
+   "error": "embed HTTP 429"
   },
   {
    "source": "tiktok/nate.b.jones",
    "ok": true,
    "scanned": 13,
-   "fresh": 5
+   "fresh": 6
   },
   {
    "source": "tiktok/rileynickerson.ai",
@@ -66,13 +64,13 @@
    "source": "youtube/nateherk",
    "ok": true,
    "scanned": 30,
-   "fresh": 5
+   "fresh": 4
   },
   {
    "source": "youtube/matthew_berman",
    "ok": true,
    "scanned": 30,
-   "fresh": 2
+   "fresh": 3
   },
   {
    "source": "youtube/GregIsenberg",
@@ -84,7 +82,7 @@
    "source": "youtube/DuncanRogoff",
    "ok": true,
    "scanned": 30,
-   "fresh": 3
+   "fresh": 4
   },
   {
    "source": "youtube/Chase-H-AI",
@@ -93,7 +91,7 @@
    "fresh": 1
   }
  ],
- "summary": "За 7 дней на YouTube больше всего просмотров в срезе у заголовка с советом от руководителя разработки Claude – около 630 тыс.; у заголовков про скрытое в Claude Desktop и заработок на 3D-сборках – около 330 тыс. и 209 тыс. Заголовок с объяснением темы приватности Claude набрал около 2,5 тыс. В TikTok подпись про неожиданное узкое место набрала 432 200 просмотров, а рекламный пост про затраты на AI-агентов – 718. Это наблюдения по подписям и числам; содержание роликов по ним установить нельзя.",
+ "summary": "За 7 дней в подборке заметны заголовки о новых способах работы с Claude: на YouTube они набрали от ≈54000 до ≈655000 просмотров. Больше всего просмотров на YouTube у ролика с призывом пересмотреть привычный подход к Claude – ≈655000; далее идут заголовки о Claude Desktop (≈337000) и 3D-проектах (≈223000). Единственный пост TikTok, о неожиданном узком месте на стыке AI, экономики и биотехнологий, набрал 439500 просмотров.",
  "signals": [
   {
    "id": "youtube:WAgDpy3XecM",
@@ -102,8 +100,8 @@
    "person": "nateherk",
    "url": "https://www.youtube.com/watch?v=WAgDpy3XecM",
    "title": "Claude Engineering Lead: Stop Using Claude Like It's 2026",
-   "posted_at": "2026-12-27T14:58:53.275Z",
-   "popularity": 630000,
+   "posted_at": "2026-12-27T13:45:20.461Z",
+   "popularity": 655000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -116,8 +114,8 @@
    },
    "media": "data/media/youtube-59fcaf3b0af9.jpg",
    "first_seen": "2026-12-28T16:41:48.908Z",
-   "why": "Совет от руководителя разработки и призыв отказаться от прежнего способа работы с Claude задают конкретный повод открыть ролик.",
-   "remake": "Вынести в заголовок один устаревший приём работы с AI и предложить актуальную замену.",
+   "why": "Заголовок сочетает ссылку на руководителя разработки Claude с призывом изменить привычный способ работы.",
+   "remake": "Попросить специалиста назвать один устаревший приём работы с AI и показать актуальный подход.",
    "about": "По заголовку, руководитель разработки Claude призывает изменить подход к использованию Claude. Конкретные советы в подписи не указаны.",
    "picked": true
   },
@@ -129,10 +127,10 @@
    "url": "https://www.tiktok.com/@nate.b.jones/video/7723780767632952607",
    "title": "A wild downstream bottleneck. #ai #economy #biotech #ainews #learnontiktok ",
    "posted_at": "2026-12-27T00:54:07.000Z",
-   "popularity": 432200,
+   "popularity": 439500,
    "popularity_unit": "просмотры",
    "metrics": {
-    "followers": 514700
+    "followers": 515300
    },
    "format": {
     "kind": "видео",
@@ -143,8 +141,8 @@
    },
    "media": "data/media/tiktok-013923a2a282.jpg",
    "first_seen": "2026-12-28T16:41:48.908Z",
-   "why": "Фраза «неожиданное узкое место» создаёт интригу без раскрытия ответа в подписи.",
-   "remake": "Назвать неожиданное узкое место в AI-native процессе и раскрыть его в ролике.",
+   "why": "Подпись строит интригу вокруг неожиданного узкого места и связывает несколько тем.",
+   "remake": "Назвать неожиданное ограничение в AI-native процессе и кратко объяснить, где оно возникает.",
    "about": "Подпись сообщает о неожиданном узком месте и отмечает темы ИИ, экономики и биотехнологий. Что именно стало узким местом, не уточняется.",
    "picked": true
   },
@@ -155,8 +153,8 @@
    "person": "matthew_berman",
    "url": "https://www.youtube.com/watch?v=X0w_iz7OM_o",
    "title": "What Anthropic Hid Inside Claude Desktop",
-   "posted_at": "2026-12-30T14:59:05.597Z",
-   "popularity": 330000,
+   "posted_at": "2026-12-30T13:45:31.188Z",
+   "popularity": 337000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -169,8 +167,8 @@
    },
    "media": "data/media/youtube-55f4354b6c9b.jpg",
    "first_seen": "2026-12-30T14:22:06.592Z",
-   "why": "Вопрос о том, что «скрыто» в Claude Desktop, строится на интриге вокруг знакомого продукта.",
-   "remake": "Показать малоочевидную функцию AI-инструмента и её применение в рабочем процессе.",
+   "why": "Фраза «что Anthropic спрятала» создаёт интригу вокруг Claude Desktop.",
+   "remake": "Вынести в заголовок малоочевидную функцию AI-инструмента и показать её применение.",
    "about": "По заголовку ролик посвящён тому, что Anthropic якобы скрыла внутри Claude Desktop. Что именно имеется в виду, подпись не сообщает.",
    "picked": true
   },
@@ -181,8 +179,8 @@
    "person": "gregisenberg",
    "url": "https://www.youtube.com/watch?v=Y3W1Es5xiMo",
    "title": "Claude 3D Builds Will Create 1,000 Millionaires",
-   "posted_at": "2026-12-28T14:59:14.763Z",
-   "popularity": 209000,
+   "posted_at": "2026-12-28T13:45:40.339Z",
+   "popularity": 223000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -195,47 +193,20 @@
    },
    "media": "data/media/youtube-85038fcb5287.jpg",
    "first_seen": "2026-12-28T16:41:48.908Z",
-   "why": "Обещание «1 000 миллионеров» подаёт тему 3D-сборок через крупный денежный результат.",
-   "remake": "Связать конкретный AI-native навык с возможностью заработка, обозначив условия и ограничения.",
+   "why": "Заголовок связывает 3D-проекты на Claude с крупным денежным обещанием.",
+   "remake": "Показать конкретную бизнес-идею на базе AI-native 3D и обозначить её возможную модель дохода.",
    "about": "Подпись выдвигает прогноз, что 3D-проекты с Claude создадут тысячу миллионеров. Основание прогноза не указано.",
    "picked": true
   },
   {
-   "id": "tiktok:7725146393228250399",
-   "platform": "tiktok",
-   "source": "@rileybrown.ai",
-   "person": "riley brown",
-   "url": "https://www.tiktok.com/@rileybrown.ai/video/7725146393228250399",
-   "title": "#Ad One of my AI agents had my deadlines ready before I woke up. Another ran up a bill while I slept. When hundreds of teams start using AI, how do you tell what’s actually worth running? Smart AI isn",
-   "posted_at": "2026-12-30T17:13:27.000Z",
-   "popularity": 718,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 647100
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-0c401b40bc09.jpg",
-   "first_seen": "2026-12-31T14:34:35.098Z",
-   "why": "Контраст между агентом, подготовившим дедлайны, и агентом, увеличившим счёт, задаёт практический конфликт.",
-   "remake": "Сопоставить полезный результат AI-агента с его затратами на одном рабочем примере.",
-   "about": "Рекламная подпись сравнивает AI-агента, подготовившего сроки задач к утру, с другим агентом, который за ночь увеличил расходы. Автор задаёт вопрос, как командам понять, каких агентов стоит запускать; конец подписи обрезан.",
-   "picked": true
-  },
-  {
-   "id": "youtube:oZAbub_XjZQ",
+   "id": "youtube:v_z59b8WRao",
    "platform": "youtube",
    "source": "@DuncanRogoff",
    "person": "duncanrogoff",
-   "url": "https://www.youtube.com/watch?v=oZAbub_XjZQ",
-   "title": "Claude's Privacy Scandal, Explained (Even If You Don't Code)",
-   "posted_at": "2026-12-31T21:59:22.254Z",
-   "popularity": 2500,
+   "url": "https://www.youtube.com/watch?v=v_z59b8WRao",
+   "title": "This Free Repo Turns Claude Into a Film Studio (Bloodshot)",
+   "posted_at": "2027-01-01T19:45:45.971Z",
+   "popularity": 54000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -246,12 +217,36 @@
     "width": 1280,
     "height": 720
    },
-   "media": "data/media/youtube-bd4e2a698669.jpg",
-   "first_seen": "2027-01-01T14:59:36.055Z",
+   "media": "data/media/youtube-bb718a15a414.jpg",
+   "first_seen": "2027-01-02T13:45:59.978Z",
    "picked": true,
-   "why": "Заголовок обещает объяснить тему приватности Claude людям без навыков программирования.",
-   "remake": "Разобрать один вопрос приватности AI-инструментов простым языком для пользователей без технического опыта.",
-   "about": "Судя по подписи, ролик объясняет названный автором скандал вокруг приватности Claude. Объяснение адресовано в том числе людям, которые не пишут код."
+   "why": "Заголовок соединяет бесплатный репозиторий с образом «киностудии» на Claude.",
+   "remake": "Показать бесплатный инструмент и один творческий процесс, который он помогает собрать с AI.",
+   "about": "По подписи, пост посвящён бесплатному репозиторию, который превращает Claude в инструмент для создания фильмов. В заголовке также указано название Bloodshot."
+  },
+  {
+   "id": "tiktok:7725911139678260493",
+   "platform": "tiktok",
+   "source": "@nate.b.jones",
+   "person": "nate b jones",
+   "url": "https://www.tiktok.com/@nate.b.jones/video/7725911139678260493",
+   "title": "Ask Codex to check your machine for Umber Finch and Sift now. #anthropic #claude #privacy #ai #dataprivacy",
+   "posted_at": "2027-01-01T18:41:03.000Z",
+   "popularity": 188400,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 515300
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-ebace77355b3.jpg",
+   "first_seen": "2027-01-02T13:45:59.978Z",
+   "picked": false
   },
   {
    "id": "tiktok:7725265863800032526",
@@ -261,10 +256,10 @@
    "url": "https://www.tiktok.com/@nate.b.jones/video/7725265863800032526",
    "title": "Blue books is definitely my favorite. #ai #economy #supplychain #ainews #datacenters ",
    "posted_at": "2026-12-31T00:57:03.000Z",
-   "popularity": 18700,
+   "popularity": 22000,
    "popularity_unit": "просмотры",
    "metrics": {
-    "followers": 514700
+    "followers": 515300
    },
    "format": {
     "kind": "видео",
@@ -285,10 +280,10 @@
    "url": "https://www.tiktok.com/@nate.b.jones/video/7724897227004497165",
    "title": "Developers everywhere are livid. #anthropic #claude #privacy #ai #learnontiktok ",
    "posted_at": "2026-12-30T01:06:33.000Z",
-   "popularity": 115400,
+   "popularity": 118900,
    "popularity_unit": "просмотры",
    "metrics": {
-    "followers": 514700
+    "followers": 515300
    },
    "format": {
     "kind": "видео",
@@ -309,10 +304,10 @@
    "url": "https://www.tiktok.com/@nate.b.jones/video/7724539783237635342",
    "title": "Let’s be purveyors of magic. #ai #llms #learnontiktok #ainews #openai ",
    "posted_at": "2026-12-29T01:59:29.000Z",
-   "popularity": 40300,
+   "popularity": 42000,
    "popularity_unit": "просмотры",
    "metrics": {
-    "followers": 514700
+    "followers": 515300
    },
    "format": {
     "kind": "видео",
@@ -333,10 +328,10 @@
    "url": "https://www.tiktok.com/@nate.b.jones/video/7724156552218758414",
    "title": "The real threat is human misuse #ai #aisafety #anthropic #ainews #cybersecurity ",
    "posted_at": "2026-12-28T01:12:21.000Z",
-   "popularity": 21600,
+   "popularity": 22500,
    "popularity_unit": "просмотры",
    "metrics": {
-    "followers": 514700
+    "followers": 515300
    },
    "format": {
     "kind": "видео",
@@ -356,8 +351,8 @@
    "person": "riley brown",
    "url": "https://www.youtube.com/watch?v=e-OkRl8pPBY",
    "title": "How to Get Ahead of AI in 2027 (10 Hard Truths)",
-   "posted_at": "2026-12-31T14:58:20.251Z",
-   "popularity": 45000,
+   "posted_at": "2026-12-31T13:44:48.961Z",
+   "popularity": 60000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -378,9 +373,9 @@
    "source": "@RileyBrownAI",
    "person": "riley brown",
    "url": "https://www.youtube.com/watch?v=r-36rTcO_h4",
-   "title": "I Combined Claude, ChatGPT & Gemini (Best AI Video Editing Setup EVER)",
-   "posted_at": "2026-12-29T14:58:22.033Z",
-   "popularity": 51000,
+   "title": "The Best AI Video Editing Setup EVER (Full T3 Code Workflow)",
+   "posted_at": "2026-12-29T13:44:50.690Z",
+   "popularity": 55000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -402,8 +397,8 @@
    "person": "nate b jones",
    "url": "https://www.youtube.com/watch?v=wsTKtx5yhV4",
    "title": "How To Get Better Work Out Of GPT-6.3 Astra: Put Gemini 4 Neon In Charge",
-   "posted_at": "2026-12-31T15:58:27.584Z",
-   "popularity": 30000,
+   "posted_at": "2027-01-01T13:44:56.192Z",
+   "popularity": 38000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -425,8 +420,8 @@
    "person": "nate b jones",
    "url": "https://www.youtube.com/watch?v=zoQIBh8mDkA",
    "title": "Claude Opus 5.6 vs Sonnet 5.6: Stop Using the Wrong Model!",
-   "posted_at": "2026-12-30T14:58:29.366Z",
-   "popularity": 49000,
+   "posted_at": "2026-12-30T13:44:58.052Z",
+   "popularity": 51000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -451,8 +446,8 @@
    "person": "nate b jones",
    "url": "https://www.youtube.com/watch?v=wtEzkMzKj1A",
    "title": "People Lost $16 Billion To Fraud In 2025. How Do You Protect Your Family In 2027?",
-   "posted_at": "2026-12-28T14:58:31.053Z",
-   "popularity": 26000,
+   "posted_at": "2026-12-28T13:44:59.759Z",
+   "popularity": 27000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -474,8 +469,8 @@
    "person": "indydevdan",
    "url": "https://www.youtube.com/watch?v=XZcVa0TcgEE",
    "title": "GPT-Live-1.2 Builds WITH Me: VIDEO Prompts with Pi, Astra, and Herdr",
-   "posted_at": "2026-12-28T14:58:38.462Z",
-   "popularity": 66000,
+   "posted_at": "2026-12-29T13:45:05.262Z",
+   "popularity": 68000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -499,9 +494,9 @@
    "source": "@nateherk",
    "person": "nateherk",
    "url": "https://www.youtube.com/watch?v=7act2C9Vwm0",
-   "title": "Y Combinator CEO Explains: The New Rules of Building a Company",
-   "posted_at": "2026-12-31T16:58:48.175Z",
-   "popularity": 59000,
+   "title": "Y Combinator CEO: AI Just Changed the Rules for Building a Company",
+   "posted_at": "2027-01-01T13:45:14.898Z",
+   "popularity": 136000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -523,8 +518,8 @@
    "person": "nateherk",
    "url": "https://www.youtube.com/watch?v=9Fh08Al6QiA",
    "title": "Anthropic Just Hit the Panic Button",
-   "posted_at": "2026-12-31T14:58:49.844Z",
-   "popularity": 146000,
+   "posted_at": "2026-12-31T13:45:16.667Z",
+   "popularity": 163000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -546,8 +541,8 @@
    "person": "nateherk",
    "url": "https://www.youtube.com/watch?v=koGxM6asj0U",
    "title": "These 5 Claude Skills Are the New SEO",
-   "posted_at": "2026-12-30T14:58:51.516Z",
-   "popularity": 66000,
+   "posted_at": "2026-12-30T13:45:18.543Z",
+   "popularity": 71000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -563,14 +558,14 @@
    "picked": false
   },
   {
-   "id": "youtube:tQfzIHSw2ds",
+   "id": "youtube:tkGtlKZieDg",
    "platform": "youtube",
-   "source": "@nateherk",
-   "person": "nateherk",
-   "url": "https://www.youtube.com/watch?v=tQfzIHSw2ds",
-   "title": "I Had Opus 5.6 Build Me the Same Game at Every Effort Level",
-   "posted_at": "2026-12-25T14:58:55.015Z",
-   "popularity": 171000,
+   "source": "@matthew_berman",
+   "person": "matthew_berman",
+   "url": "https://www.youtube.com/watch?v=tkGtlKZieDg",
+   "title": "Elon Is So Back",
+   "posted_at": "2027-01-02T01:45:27.684Z",
+   "popularity": 179000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -581,8 +576,8 @@
     "width": 1280,
     "height": 720
    },
-   "media": "data/media/youtube-6992b27e723e.jpg",
-   "first_seen": "2026-12-25T13:49:30.561Z",
+   "media": "data/media/youtube-073b99d26902.jpg",
+   "first_seen": "2027-01-02T13:45:59.978Z",
    "picked": false
   },
   {
@@ -615,8 +610,8 @@
    "person": "gregisenberg",
    "url": "https://www.youtube.com/watch?v=HXrD7kddf9A",
    "title": "The 4 Best AI Startup Ideas to Make $2,740/day in 2027",
-   "posted_at": "2026-12-31T14:59:11.192Z",
-   "popularity": 73000,
+   "posted_at": "2026-12-31T13:45:36.881Z",
+   "popularity": 96000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -638,8 +633,8 @@
    "person": "gregisenberg",
    "url": "https://www.youtube.com/watch?v=ITJs0RaRNEc",
    "title": "AI Agents for Marketing FULL COURSE (2027)",
-   "posted_at": "2026-12-29T14:59:13.014Z",
-   "popularity": 124000,
+   "posted_at": "2026-12-29T13:45:38.665Z",
+   "popularity": 133000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -655,14 +650,40 @@
    "picked": false
   },
   {
+   "id": "youtube:oZAbub_XjZQ",
+   "platform": "youtube",
+   "source": "@DuncanRogoff",
+   "person": "duncanrogoff",
+   "url": "https://www.youtube.com/watch?v=oZAbub_XjZQ",
+   "title": "Claude's Privacy Scandal, Explained (Even If You Don't Code)",
+   "posted_at": "2027-01-01T13:45:47.658Z",
+   "popularity": 3500,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-bd4e2a698669.jpg",
+   "first_seen": "2027-01-01T14:59:36.055Z",
+   "why": "Заголовок обещает объяснить тему приватности Claude людям без навыков программирования.",
+   "remake": "Разобрать один вопрос приватности AI-инструментов простым языком для пользователей без технического опыта.",
+   "about": "Судя по подписи, ролик объясняет названный автором скандал вокруг приватности Claude. Объяснение адресовано в том числе людям, которые не пишут код.",
+   "picked": true
+  },
+  {
    "id": "youtube:h5CjonXNOzs",
    "platform": "youtube",
    "source": "@DuncanRogoff",
    "person": "duncanrogoff",
    "url": "https://www.youtube.com/watch?v=h5CjonXNOzs",
    "title": "Claude Code + Grokbot Is So Good It Feels Illegal",
-   "posted_at": "2026-12-27T14:59:23.886Z",
-   "popularity": 19000,
+   "posted_at": "2026-12-28T13:45:49.354Z",
+   "popularity": 21000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -684,8 +705,8 @@
    "person": "duncanrogoff",
    "url": "https://www.youtube.com/watch?v=mZ0D2e5ooUA",
    "title": "Give Me 17 minutes and I’ll Make You Disgustingly Good with Opus 5.6 for Faceless Videos",
-   "posted_at": "2026-12-26T14:59:25.662Z",
-   "popularity": 8500,
+   "posted_at": "2026-12-26T13:45:51.078Z",
+   "popularity": 8600,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -710,8 +731,8 @@
    "person": "chase-h-ai",
    "url": "https://www.youtube.com/watch?v=UPQXEq3k2Zo",
    "title": "Give Me 5 Minutes, I’ll Make You a Claude Code Expert",
-   "posted_at": "2026-12-31T14:59:31.070Z",
-   "popularity": 13000,
+   "posted_at": "2026-12-31T13:45:56.644Z",
+   "popularity": 15000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -727,6 +748,33 @@
    "why": "Заголовок обещает освоить Claude Code за пять минут.",
    "remake": "Сделать короткий урок по одному навыку Claude Code с ясным результатом.",
    "about": "По заголовку автор обещает за пять минут научить зрителя пользоваться Claude Code на уровне эксперта. Содержание урока в подписи не указано.",
+   "picked": true
+  },
+  {
+   "id": "tiktok:7725146393228250399",
+   "platform": "tiktok",
+   "source": "@rileybrown.ai",
+   "person": "riley brown",
+   "url": "https://www.tiktok.com/@rileybrown.ai/video/7725146393228250399",
+   "title": "#Ad One of my AI agents had my deadlines ready before I woke up. Another ran up a bill while I slept. When hundreds of teams start using AI, how do you tell what’s actually worth running? Smart AI isn",
+   "posted_at": "2026-12-30T17:13:27.000Z",
+   "popularity": 718,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 647100
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-0c401b40bc09.jpg",
+   "first_seen": "2026-12-31T14:34:35.098Z",
+   "why": "Контраст между агентом, подготовившим дедлайны, и агентом, увеличившим счёт, задаёт практический конфликт.",
+   "remake": "Сопоставить полезный результат AI-агента с его затратами на одном рабочем примере.",
+   "about": "Рекламная подпись сравнивает AI-агента, подготовившего сроки задач к утру, с другим агентом, который за ночь увеличил расходы. Автор задаёт вопрос, как командам понять, каких агентов стоит запускать; конец подписи обрезан.",
    "picked": true
   },
   {
